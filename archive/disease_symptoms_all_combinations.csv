@@ -1,0 +1,2049 @@
+Fever,Cough,Fatigue,Headache,RunnyNose,SoreThroat,ChestPain,ShortnessOfBreath,MusclePain,LossOfSmell,Nausea,Disease
+0,0,0,0,0,0,0,0,0,0,0,Healthy
+0,0,0,0,0,0,0,0,0,0,1,Food Poisoning
+0,0,0,0,0,0,0,0,0,1,0,Infection/Other
+0,0,0,0,0,0,0,0,0,1,1,Food Poisoning
+0,0,0,0,0,0,0,0,1,0,0,Muscle Strain
+0,0,0,0,0,0,0,0,1,0,1,Food Poisoning
+0,0,0,0,0,0,0,0,1,1,0,Muscle Strain
+0,0,0,0,0,0,0,0,1,1,1,Food Poisoning
+0,0,0,0,0,0,0,1,0,0,0,Infection/Other
+0,0,0,0,0,0,0,1,0,0,1,Food Poisoning
+0,0,0,0,0,0,0,1,0,1,0,Infection/Other
+0,0,0,0,0,0,0,1,0,1,1,Food Poisoning
+0,0,0,0,0,0,0,1,1,0,0,Infection/Other
+0,0,0,0,0,0,0,1,1,0,1,Food Poisoning
+0,0,0,0,0,0,0,1,1,1,0,Infection/Other
+0,0,0,0,0,0,0,1,1,1,1,Food Poisoning
+0,0,0,0,0,0,1,0,0,0,0,Infection/Other
+0,0,0,0,0,0,1,0,0,0,1,Food Poisoning
+0,0,0,0,0,0,1,0,0,1,0,Infection/Other
+0,0,0,0,0,0,1,0,0,1,1,Food Poisoning
+0,0,0,0,0,0,1,0,1,0,0,Infection/Other
+0,0,0,0,0,0,1,0,1,0,1,Food Poisoning
+0,0,0,0,0,0,1,0,1,1,0,Infection/Other
+0,0,0,0,0,0,1,0,1,1,1,Food Poisoning
+0,0,0,0,0,0,1,1,0,0,0,Heart Disease
+0,0,0,0,0,0,1,1,0,0,1,Heart Disease
+0,0,0,0,0,0,1,1,0,1,0,Heart Disease
+0,0,0,0,0,0,1,1,0,1,1,Heart Disease
+0,0,0,0,0,0,1,1,1,0,0,Heart Disease
+0,0,0,0,0,0,1,1,1,0,1,Heart Disease
+0,0,0,0,0,0,1,1,1,1,0,Heart Disease
+0,0,0,0,0,0,1,1,1,1,1,Heart Disease
+0,0,0,0,0,1,0,0,0,0,0,Infection/Other
+0,0,0,0,0,1,0,0,0,0,1,Food Poisoning
+0,0,0,0,0,1,0,0,0,1,0,Infection/Other
+0,0,0,0,0,1,0,0,0,1,1,Food Poisoning
+0,0,0,0,0,1,0,0,1,0,0,Muscle Strain
+0,0,0,0,0,1,0,0,1,0,1,Food Poisoning
+0,0,0,0,0,1,0,0,1,1,0,Muscle Strain
+0,0,0,0,0,1,0,0,1,1,1,Food Poisoning
+0,0,0,0,0,1,0,1,0,0,0,Infection/Other
+0,0,0,0,0,1,0,1,0,0,1,Food Poisoning
+0,0,0,0,0,1,0,1,0,1,0,Infection/Other
+0,0,0,0,0,1,0,1,0,1,1,Food Poisoning
+0,0,0,0,0,1,0,1,1,0,0,Infection/Other
+0,0,0,0,0,1,0,1,1,0,1,Food Poisoning
+0,0,0,0,0,1,0,1,1,1,0,Infection/Other
+0,0,0,0,0,1,0,1,1,1,1,Food Poisoning
+0,0,0,0,0,1,1,0,0,0,0,Infection/Other
+0,0,0,0,0,1,1,0,0,0,1,Food Poisoning
+0,0,0,0,0,1,1,0,0,1,0,Infection/Other
+0,0,0,0,0,1,1,0,0,1,1,Food Poisoning
+0,0,0,0,0,1,1,0,1,0,0,Infection/Other
+0,0,0,0,0,1,1,0,1,0,1,Food Poisoning
+0,0,0,0,0,1,1,0,1,1,0,Infection/Other
+0,0,0,0,0,1,1,0,1,1,1,Food Poisoning
+0,0,0,0,0,1,1,1,0,0,0,Heart Disease
+0,0,0,0,0,1,1,1,0,0,1,Heart Disease
+0,0,0,0,0,1,1,1,0,1,0,Heart Disease
+0,0,0,0,0,1,1,1,0,1,1,Heart Disease
+0,0,0,0,0,1,1,1,1,0,0,Heart Disease
+0,0,0,0,0,1,1,1,1,0,1,Heart Disease
+0,0,0,0,0,1,1,1,1,1,0,Heart Disease
+0,0,0,0,0,1,1,1,1,1,1,Heart Disease
+0,0,0,0,1,0,0,0,0,0,0,Allergies
+0,0,0,0,1,0,0,0,0,0,1,Food Poisoning
+0,0,0,0,1,0,0,0,0,1,0,Allergies
+0,0,0,0,1,0,0,0,0,1,1,Food Poisoning
+0,0,0,0,1,0,0,0,1,0,0,Muscle Strain
+0,0,0,0,1,0,0,0,1,0,1,Food Poisoning
+0,0,0,0,1,0,0,0,1,1,0,Muscle Strain
+0,0,0,0,1,0,0,0,1,1,1,Food Poisoning
+0,0,0,0,1,0,0,1,0,0,0,Allergies
+0,0,0,0,1,0,0,1,0,0,1,Food Poisoning
+0,0,0,0,1,0,0,1,0,1,0,Allergies
+0,0,0,0,1,0,0,1,0,1,1,Food Poisoning
+0,0,0,0,1,0,0,1,1,0,0,Allergies
+0,0,0,0,1,0,0,1,1,0,1,Food Poisoning
+0,0,0,0,1,0,0,1,1,1,0,Allergies
+0,0,0,0,1,0,0,1,1,1,1,Food Poisoning
+0,0,0,0,1,0,1,0,0,0,0,Allergies
+0,0,0,0,1,0,1,0,0,0,1,Food Poisoning
+0,0,0,0,1,0,1,0,0,1,0,Allergies
+0,0,0,0,1,0,1,0,0,1,1,Food Poisoning
+0,0,0,0,1,0,1,0,1,0,0,Allergies
+0,0,0,0,1,0,1,0,1,0,1,Food Poisoning
+0,0,0,0,1,0,1,0,1,1,0,Allergies
+0,0,0,0,1,0,1,0,1,1,1,Food Poisoning
+0,0,0,0,1,0,1,1,0,0,0,Heart Disease
+0,0,0,0,1,0,1,1,0,0,1,Heart Disease
+0,0,0,0,1,0,1,1,0,1,0,Heart Disease
+0,0,0,0,1,0,1,1,0,1,1,Heart Disease
+0,0,0,0,1,0,1,1,1,0,0,Heart Disease
+0,0,0,0,1,0,1,1,1,0,1,Heart Disease
+0,0,0,0,1,0,1,1,1,1,0,Heart Disease
+0,0,0,0,1,0,1,1,1,1,1,Heart Disease
+0,0,0,0,1,1,0,0,0,0,0,Common Cold
+0,0,0,0,1,1,0,0,0,0,1,Food Poisoning
+0,0,0,0,1,1,0,0,0,1,0,Common Cold
+0,0,0,0,1,1,0,0,0,1,1,Food Poisoning
+0,0,0,0,1,1,0,0,1,0,0,Common Cold
+0,0,0,0,1,1,0,0,1,0,1,Food Poisoning
+0,0,0,0,1,1,0,0,1,1,0,Common Cold
+0,0,0,0,1,1,0,0,1,1,1,Food Poisoning
+0,0,0,0,1,1,0,1,0,0,0,Common Cold
+0,0,0,0,1,1,0,1,0,0,1,Food Poisoning
+0,0,0,0,1,1,0,1,0,1,0,Common Cold
+0,0,0,0,1,1,0,1,0,1,1,Food Poisoning
+0,0,0,0,1,1,0,1,1,0,0,Common Cold
+0,0,0,0,1,1,0,1,1,0,1,Food Poisoning
+0,0,0,0,1,1,0,1,1,1,0,Common Cold
+0,0,0,0,1,1,0,1,1,1,1,Food Poisoning
+0,0,0,0,1,1,1,0,0,0,0,Common Cold
+0,0,0,0,1,1,1,0,0,0,1,Food Poisoning
+0,0,0,0,1,1,1,0,0,1,0,Common Cold
+0,0,0,0,1,1,1,0,0,1,1,Food Poisoning
+0,0,0,0,1,1,1,0,1,0,0,Common Cold
+0,0,0,0,1,1,1,0,1,0,1,Food Poisoning
+0,0,0,0,1,1,1,0,1,1,0,Common Cold
+0,0,0,0,1,1,1,0,1,1,1,Food Poisoning
+0,0,0,0,1,1,1,1,0,0,0,Heart Disease
+0,0,0,0,1,1,1,1,0,0,1,Heart Disease
+0,0,0,0,1,1,1,1,0,1,0,Heart Disease
+0,0,0,0,1,1,1,1,0,1,1,Heart Disease
+0,0,0,0,1,1,1,1,1,0,0,Heart Disease
+0,0,0,0,1,1,1,1,1,0,1,Heart Disease
+0,0,0,0,1,1,1,1,1,1,0,Heart Disease
+0,0,0,0,1,1,1,1,1,1,1,Heart Disease
+0,0,0,1,0,0,0,0,0,0,0,Migraine
+0,0,0,1,0,0,0,0,0,0,1,Food Poisoning
+0,0,0,1,0,0,0,0,0,1,0,Migraine
+0,0,0,1,0,0,0,0,0,1,1,Food Poisoning
+0,0,0,1,0,0,0,0,1,0,0,Migraine
+0,0,0,1,0,0,0,0,1,0,1,Food Poisoning
+0,0,0,1,0,0,0,0,1,1,0,Migraine
+0,0,0,1,0,0,0,0,1,1,1,Food Poisoning
+0,0,0,1,0,0,0,1,0,0,0,Migraine
+0,0,0,1,0,0,0,1,0,0,1,Food Poisoning
+0,0,0,1,0,0,0,1,0,1,0,Migraine
+0,0,0,1,0,0,0,1,0,1,1,Food Poisoning
+0,0,0,1,0,0,0,1,1,0,0,Migraine
+0,0,0,1,0,0,0,1,1,0,1,Food Poisoning
+0,0,0,1,0,0,0,1,1,1,0,Migraine
+0,0,0,1,0,0,0,1,1,1,1,Food Poisoning
+0,0,0,1,0,0,1,0,0,0,0,Migraine
+0,0,0,1,0,0,1,0,0,0,1,Food Poisoning
+0,0,0,1,0,0,1,0,0,1,0,Migraine
+0,0,0,1,0,0,1,0,0,1,1,Food Poisoning
+0,0,0,1,0,0,1,0,1,0,0,Migraine
+0,0,0,1,0,0,1,0,1,0,1,Food Poisoning
+0,0,0,1,0,0,1,0,1,1,0,Migraine
+0,0,0,1,0,0,1,0,1,1,1,Food Poisoning
+0,0,0,1,0,0,1,1,0,0,0,Heart Disease
+0,0,0,1,0,0,1,1,0,0,1,Heart Disease
+0,0,0,1,0,0,1,1,0,1,0,Heart Disease
+0,0,0,1,0,0,1,1,0,1,1,Heart Disease
+0,0,0,1,0,0,1,1,1,0,0,Heart Disease
+0,0,0,1,0,0,1,1,1,0,1,Heart Disease
+0,0,0,1,0,0,1,1,1,1,0,Heart Disease
+0,0,0,1,0,0,1,1,1,1,1,Heart Disease
+0,0,0,1,0,1,0,0,0,0,0,Infection/Other
+0,0,0,1,0,1,0,0,0,0,1,Food Poisoning
+0,0,0,1,0,1,0,0,0,1,0,Infection/Other
+0,0,0,1,0,1,0,0,0,1,1,Food Poisoning
+0,0,0,1,0,1,0,0,1,0,0,Muscle Strain
+0,0,0,1,0,1,0,0,1,0,1,Food Poisoning
+0,0,0,1,0,1,0,0,1,1,0,Muscle Strain
+0,0,0,1,0,1,0,0,1,1,1,Food Poisoning
+0,0,0,1,0,1,0,1,0,0,0,Infection/Other
+0,0,0,1,0,1,0,1,0,0,1,Food Poisoning
+0,0,0,1,0,1,0,1,0,1,0,Infection/Other
+0,0,0,1,0,1,0,1,0,1,1,Food Poisoning
+0,0,0,1,0,1,0,1,1,0,0,Infection/Other
+0,0,0,1,0,1,0,1,1,0,1,Food Poisoning
+0,0,0,1,0,1,0,1,1,1,0,Infection/Other
+0,0,0,1,0,1,0,1,1,1,1,Food Poisoning
+0,0,0,1,0,1,1,0,0,0,0,Infection/Other
+0,0,0,1,0,1,1,0,0,0,1,Food Poisoning
+0,0,0,1,0,1,1,0,0,1,0,Infection/Other
+0,0,0,1,0,1,1,0,0,1,1,Food Poisoning
+0,0,0,1,0,1,1,0,1,0,0,Infection/Other
+0,0,0,1,0,1,1,0,1,0,1,Food Poisoning
+0,0,0,1,0,1,1,0,1,1,0,Infection/Other
+0,0,0,1,0,1,1,0,1,1,1,Food Poisoning
+0,0,0,1,0,1,1,1,0,0,0,Heart Disease
+0,0,0,1,0,1,1,1,0,0,1,Heart Disease
+0,0,0,1,0,1,1,1,0,1,0,Heart Disease
+0,0,0,1,0,1,1,1,0,1,1,Heart Disease
+0,0,0,1,0,1,1,1,1,0,0,Heart Disease
+0,0,0,1,0,1,1,1,1,0,1,Heart Disease
+0,0,0,1,0,1,1,1,1,1,0,Heart Disease
+0,0,0,1,0,1,1,1,1,1,1,Heart Disease
+0,0,0,1,1,0,0,0,0,0,0,Allergies
+0,0,0,1,1,0,0,0,0,0,1,Food Poisoning
+0,0,0,1,1,0,0,0,0,1,0,Allergies
+0,0,0,1,1,0,0,0,0,1,1,Food Poisoning
+0,0,0,1,1,0,0,0,1,0,0,Muscle Strain
+0,0,0,1,1,0,0,0,1,0,1,Food Poisoning
+0,0,0,1,1,0,0,0,1,1,0,Muscle Strain
+0,0,0,1,1,0,0,0,1,1,1,Food Poisoning
+0,0,0,1,1,0,0,1,0,0,0,Allergies
+0,0,0,1,1,0,0,1,0,0,1,Food Poisoning
+0,0,0,1,1,0,0,1,0,1,0,Allergies
+0,0,0,1,1,0,0,1,0,1,1,Food Poisoning
+0,0,0,1,1,0,0,1,1,0,0,Allergies
+0,0,0,1,1,0,0,1,1,0,1,Food Poisoning
+0,0,0,1,1,0,0,1,1,1,0,Allergies
+0,0,0,1,1,0,0,1,1,1,1,Food Poisoning
+0,0,0,1,1,0,1,0,0,0,0,Allergies
+0,0,0,1,1,0,1,0,0,0,1,Food Poisoning
+0,0,0,1,1,0,1,0,0,1,0,Allergies
+0,0,0,1,1,0,1,0,0,1,1,Food Poisoning
+0,0,0,1,1,0,1,0,1,0,0,Allergies
+0,0,0,1,1,0,1,0,1,0,1,Food Poisoning
+0,0,0,1,1,0,1,0,1,1,0,Allergies
+0,0,0,1,1,0,1,0,1,1,1,Food Poisoning
+0,0,0,1,1,0,1,1,0,0,0,Heart Disease
+0,0,0,1,1,0,1,1,0,0,1,Heart Disease
+0,0,0,1,1,0,1,1,0,1,0,Heart Disease
+0,0,0,1,1,0,1,1,0,1,1,Heart Disease
+0,0,0,1,1,0,1,1,1,0,0,Heart Disease
+0,0,0,1,1,0,1,1,1,0,1,Heart Disease
+0,0,0,1,1,0,1,1,1,1,0,Heart Disease
+0,0,0,1,1,0,1,1,1,1,1,Heart Disease
+0,0,0,1,1,1,0,0,0,0,0,Common Cold
+0,0,0,1,1,1,0,0,0,0,1,Food Poisoning
+0,0,0,1,1,1,0,0,0,1,0,Common Cold
+0,0,0,1,1,1,0,0,0,1,1,Food Poisoning
+0,0,0,1,1,1,0,0,1,0,0,Common Cold
+0,0,0,1,1,1,0,0,1,0,1,Food Poisoning
+0,0,0,1,1,1,0,0,1,1,0,Common Cold
+0,0,0,1,1,1,0,0,1,1,1,Food Poisoning
+0,0,0,1,1,1,0,1,0,0,0,Common Cold
+0,0,0,1,1,1,0,1,0,0,1,Food Poisoning
+0,0,0,1,1,1,0,1,0,1,0,Common Cold
+0,0,0,1,1,1,0,1,0,1,1,Food Poisoning
+0,0,0,1,1,1,0,1,1,0,0,Common Cold
+0,0,0,1,1,1,0,1,1,0,1,Food Poisoning
+0,0,0,1,1,1,0,1,1,1,0,Common Cold
+0,0,0,1,1,1,0,1,1,1,1,Food Poisoning
+0,0,0,1,1,1,1,0,0,0,0,Common Cold
+0,0,0,1,1,1,1,0,0,0,1,Food Poisoning
+0,0,0,1,1,1,1,0,0,1,0,Common Cold
+0,0,0,1,1,1,1,0,0,1,1,Food Poisoning
+0,0,0,1,1,1,1,0,1,0,0,Common Cold
+0,0,0,1,1,1,1,0,1,0,1,Food Poisoning
+0,0,0,1,1,1,1,0,1,1,0,Common Cold
+0,0,0,1,1,1,1,0,1,1,1,Food Poisoning
+0,0,0,1,1,1,1,1,0,0,0,Heart Disease
+0,0,0,1,1,1,1,1,0,0,1,Heart Disease
+0,0,0,1,1,1,1,1,0,1,0,Heart Disease
+0,0,0,1,1,1,1,1,0,1,1,Heart Disease
+0,0,0,1,1,1,1,1,1,0,0,Heart Disease
+0,0,0,1,1,1,1,1,1,0,1,Heart Disease
+0,0,0,1,1,1,1,1,1,1,0,Heart Disease
+0,0,0,1,1,1,1,1,1,1,1,Heart Disease
+0,0,1,0,0,0,0,0,0,0,0,Infection/Other
+0,0,1,0,0,0,0,0,0,0,1,Food Poisoning
+0,0,1,0,0,0,0,0,0,1,0,Infection/Other
+0,0,1,0,0,0,0,0,0,1,1,Food Poisoning
+0,0,1,0,0,0,0,0,1,0,0,Muscle Strain
+0,0,1,0,0,0,0,0,1,0,1,Food Poisoning
+0,0,1,0,0,0,0,0,1,1,0,Muscle Strain
+0,0,1,0,0,0,0,0,1,1,1,Food Poisoning
+0,0,1,0,0,0,0,1,0,0,0,Infection/Other
+0,0,1,0,0,0,0,1,0,0,1,Food Poisoning
+0,0,1,0,0,0,0,1,0,1,0,Infection/Other
+0,0,1,0,0,0,0,1,0,1,1,Food Poisoning
+0,0,1,0,0,0,0,1,1,0,0,Infection/Other
+0,0,1,0,0,0,0,1,1,0,1,Food Poisoning
+0,0,1,0,0,0,0,1,1,1,0,Infection/Other
+0,0,1,0,0,0,0,1,1,1,1,Food Poisoning
+0,0,1,0,0,0,1,0,0,0,0,Infection/Other
+0,0,1,0,0,0,1,0,0,0,1,Food Poisoning
+0,0,1,0,0,0,1,0,0,1,0,Infection/Other
+0,0,1,0,0,0,1,0,0,1,1,Food Poisoning
+0,0,1,0,0,0,1,0,1,0,0,Infection/Other
+0,0,1,0,0,0,1,0,1,0,1,Food Poisoning
+0,0,1,0,0,0,1,0,1,1,0,Infection/Other
+0,0,1,0,0,0,1,0,1,1,1,Food Poisoning
+0,0,1,0,0,0,1,1,0,0,0,Heart Disease
+0,0,1,0,0,0,1,1,0,0,1,Heart Disease
+0,0,1,0,0,0,1,1,0,1,0,Heart Disease
+0,0,1,0,0,0,1,1,0,1,1,Heart Disease
+0,0,1,0,0,0,1,1,1,0,0,Heart Disease
+0,0,1,0,0,0,1,1,1,0,1,Heart Disease
+0,0,1,0,0,0,1,1,1,1,0,Heart Disease
+0,0,1,0,0,0,1,1,1,1,1,Heart Disease
+0,0,1,0,0,1,0,0,0,0,0,Infection/Other
+0,0,1,0,0,1,0,0,0,0,1,Food Poisoning
+0,0,1,0,0,1,0,0,0,1,0,Infection/Other
+0,0,1,0,0,1,0,0,0,1,1,Food Poisoning
+0,0,1,0,0,1,0,0,1,0,0,Muscle Strain
+0,0,1,0,0,1,0,0,1,0,1,Food Poisoning
+0,0,1,0,0,1,0,0,1,1,0,Muscle Strain
+0,0,1,0,0,1,0,0,1,1,1,Food Poisoning
+0,0,1,0,0,1,0,1,0,0,0,Infection/Other
+0,0,1,0,0,1,0,1,0,0,1,Food Poisoning
+0,0,1,0,0,1,0,1,0,1,0,Infection/Other
+0,0,1,0,0,1,0,1,0,1,1,Food Poisoning
+0,0,1,0,0,1,0,1,1,0,0,Infection/Other
+0,0,1,0,0,1,0,1,1,0,1,Food Poisoning
+0,0,1,0,0,1,0,1,1,1,0,Infection/Other
+0,0,1,0,0,1,0,1,1,1,1,Food Poisoning
+0,0,1,0,0,1,1,0,0,0,0,Infection/Other
+0,0,1,0,0,1,1,0,0,0,1,Food Poisoning
+0,0,1,0,0,1,1,0,0,1,0,Infection/Other
+0,0,1,0,0,1,1,0,0,1,1,Food Poisoning
+0,0,1,0,0,1,1,0,1,0,0,Infection/Other
+0,0,1,0,0,1,1,0,1,0,1,Food Poisoning
+0,0,1,0,0,1,1,0,1,1,0,Infection/Other
+0,0,1,0,0,1,1,0,1,1,1,Food Poisoning
+0,0,1,0,0,1,1,1,0,0,0,Heart Disease
+0,0,1,0,0,1,1,1,0,0,1,Heart Disease
+0,0,1,0,0,1,1,1,0,1,0,Heart Disease
+0,0,1,0,0,1,1,1,0,1,1,Heart Disease
+0,0,1,0,0,1,1,1,1,0,0,Heart Disease
+0,0,1,0,0,1,1,1,1,0,1,Heart Disease
+0,0,1,0,0,1,1,1,1,1,0,Heart Disease
+0,0,1,0,0,1,1,1,1,1,1,Heart Disease
+0,0,1,0,1,0,0,0,0,0,0,Allergies
+0,0,1,0,1,0,0,0,0,0,1,Food Poisoning
+0,0,1,0,1,0,0,0,0,1,0,Allergies
+0,0,1,0,1,0,0,0,0,1,1,Food Poisoning
+0,0,1,0,1,0,0,0,1,0,0,Muscle Strain
+0,0,1,0,1,0,0,0,1,0,1,Food Poisoning
+0,0,1,0,1,0,0,0,1,1,0,Muscle Strain
+0,0,1,0,1,0,0,0,1,1,1,Food Poisoning
+0,0,1,0,1,0,0,1,0,0,0,Allergies
+0,0,1,0,1,0,0,1,0,0,1,Food Poisoning
+0,0,1,0,1,0,0,1,0,1,0,Allergies
+0,0,1,0,1,0,0,1,0,1,1,Food Poisoning
+0,0,1,0,1,0,0,1,1,0,0,Allergies
+0,0,1,0,1,0,0,1,1,0,1,Food Poisoning
+0,0,1,0,1,0,0,1,1,1,0,Allergies
+0,0,1,0,1,0,0,1,1,1,1,Food Poisoning
+0,0,1,0,1,0,1,0,0,0,0,Allergies
+0,0,1,0,1,0,1,0,0,0,1,Food Poisoning
+0,0,1,0,1,0,1,0,0,1,0,Allergies
+0,0,1,0,1,0,1,0,0,1,1,Food Poisoning
+0,0,1,0,1,0,1,0,1,0,0,Allergies
+0,0,1,0,1,0,1,0,1,0,1,Food Poisoning
+0,0,1,0,1,0,1,0,1,1,0,Allergies
+0,0,1,0,1,0,1,0,1,1,1,Food Poisoning
+0,0,1,0,1,0,1,1,0,0,0,Heart Disease
+0,0,1,0,1,0,1,1,0,0,1,Heart Disease
+0,0,1,0,1,0,1,1,0,1,0,Heart Disease
+0,0,1,0,1,0,1,1,0,1,1,Heart Disease
+0,0,1,0,1,0,1,1,1,0,0,Heart Disease
+0,0,1,0,1,0,1,1,1,0,1,Heart Disease
+0,0,1,0,1,0,1,1,1,1,0,Heart Disease
+0,0,1,0,1,0,1,1,1,1,1,Heart Disease
+0,0,1,0,1,1,0,0,0,0,0,Common Cold
+0,0,1,0,1,1,0,0,0,0,1,Food Poisoning
+0,0,1,0,1,1,0,0,0,1,0,Common Cold
+0,0,1,0,1,1,0,0,0,1,1,Food Poisoning
+0,0,1,0,1,1,0,0,1,0,0,Common Cold
+0,0,1,0,1,1,0,0,1,0,1,Food Poisoning
+0,0,1,0,1,1,0,0,1,1,0,Common Cold
+0,0,1,0,1,1,0,0,1,1,1,Food Poisoning
+0,0,1,0,1,1,0,1,0,0,0,Common Cold
+0,0,1,0,1,1,0,1,0,0,1,Food Poisoning
+0,0,1,0,1,1,0,1,0,1,0,Common Cold
+0,0,1,0,1,1,0,1,0,1,1,Food Poisoning
+0,0,1,0,1,1,0,1,1,0,0,Common Cold
+0,0,1,0,1,1,0,1,1,0,1,Food Poisoning
+0,0,1,0,1,1,0,1,1,1,0,Common Cold
+0,0,1,0,1,1,0,1,1,1,1,Food Poisoning
+0,0,1,0,1,1,1,0,0,0,0,Common Cold
+0,0,1,0,1,1,1,0,0,0,1,Food Poisoning
+0,0,1,0,1,1,1,0,0,1,0,Common Cold
+0,0,1,0,1,1,1,0,0,1,1,Food Poisoning
+0,0,1,0,1,1,1,0,1,0,0,Common Cold
+0,0,1,0,1,1,1,0,1,0,1,Food Poisoning
+0,0,1,0,1,1,1,0,1,1,0,Common Cold
+0,0,1,0,1,1,1,0,1,1,1,Food Poisoning
+0,0,1,0,1,1,1,1,0,0,0,Heart Disease
+0,0,1,0,1,1,1,1,0,0,1,Heart Disease
+0,0,1,0,1,1,1,1,0,1,0,Heart Disease
+0,0,1,0,1,1,1,1,0,1,1,Heart Disease
+0,0,1,0,1,1,1,1,1,0,0,Heart Disease
+0,0,1,0,1,1,1,1,1,0,1,Heart Disease
+0,0,1,0,1,1,1,1,1,1,0,Heart Disease
+0,0,1,0,1,1,1,1,1,1,1,Heart Disease
+0,0,1,1,0,0,0,0,0,0,0,Migraine
+0,0,1,1,0,0,0,0,0,0,1,Food Poisoning
+0,0,1,1,0,0,0,0,0,1,0,Migraine
+0,0,1,1,0,0,0,0,0,1,1,Food Poisoning
+0,0,1,1,0,0,0,0,1,0,0,Migraine
+0,0,1,1,0,0,0,0,1,0,1,Food Poisoning
+0,0,1,1,0,0,0,0,1,1,0,Migraine
+0,0,1,1,0,0,0,0,1,1,1,Food Poisoning
+0,0,1,1,0,0,0,1,0,0,0,Migraine
+0,0,1,1,0,0,0,1,0,0,1,Food Poisoning
+0,0,1,1,0,0,0,1,0,1,0,Migraine
+0,0,1,1,0,0,0,1,0,1,1,Food Poisoning
+0,0,1,1,0,0,0,1,1,0,0,Migraine
+0,0,1,1,0,0,0,1,1,0,1,Food Poisoning
+0,0,1,1,0,0,0,1,1,1,0,Migraine
+0,0,1,1,0,0,0,1,1,1,1,Food Poisoning
+0,0,1,1,0,0,1,0,0,0,0,Migraine
+0,0,1,1,0,0,1,0,0,0,1,Food Poisoning
+0,0,1,1,0,0,1,0,0,1,0,Migraine
+0,0,1,1,0,0,1,0,0,1,1,Food Poisoning
+0,0,1,1,0,0,1,0,1,0,0,Migraine
+0,0,1,1,0,0,1,0,1,0,1,Food Poisoning
+0,0,1,1,0,0,1,0,1,1,0,Migraine
+0,0,1,1,0,0,1,0,1,1,1,Food Poisoning
+0,0,1,1,0,0,1,1,0,0,0,Heart Disease
+0,0,1,1,0,0,1,1,0,0,1,Heart Disease
+0,0,1,1,0,0,1,1,0,1,0,Heart Disease
+0,0,1,1,0,0,1,1,0,1,1,Heart Disease
+0,0,1,1,0,0,1,1,1,0,0,Heart Disease
+0,0,1,1,0,0,1,1,1,0,1,Heart Disease
+0,0,1,1,0,0,1,1,1,1,0,Heart Disease
+0,0,1,1,0,0,1,1,1,1,1,Heart Disease
+0,0,1,1,0,1,0,0,0,0,0,Infection/Other
+0,0,1,1,0,1,0,0,0,0,1,Food Poisoning
+0,0,1,1,0,1,0,0,0,1,0,Infection/Other
+0,0,1,1,0,1,0,0,0,1,1,Food Poisoning
+0,0,1,1,0,1,0,0,1,0,0,Muscle Strain
+0,0,1,1,0,1,0,0,1,0,1,Food Poisoning
+0,0,1,1,0,1,0,0,1,1,0,Muscle Strain
+0,0,1,1,0,1,0,0,1,1,1,Food Poisoning
+0,0,1,1,0,1,0,1,0,0,0,Infection/Other
+0,0,1,1,0,1,0,1,0,0,1,Food Poisoning
+0,0,1,1,0,1,0,1,0,1,0,Infection/Other
+0,0,1,1,0,1,0,1,0,1,1,Food Poisoning
+0,0,1,1,0,1,0,1,1,0,0,Infection/Other
+0,0,1,1,0,1,0,1,1,0,1,Food Poisoning
+0,0,1,1,0,1,0,1,1,1,0,Infection/Other
+0,0,1,1,0,1,0,1,1,1,1,Food Poisoning
+0,0,1,1,0,1,1,0,0,0,0,Infection/Other
+0,0,1,1,0,1,1,0,0,0,1,Food Poisoning
+0,0,1,1,0,1,1,0,0,1,0,Infection/Other
+0,0,1,1,0,1,1,0,0,1,1,Food Poisoning
+0,0,1,1,0,1,1,0,1,0,0,Infection/Other
+0,0,1,1,0,1,1,0,1,0,1,Food Poisoning
+0,0,1,1,0,1,1,0,1,1,0,Infection/Other
+0,0,1,1,0,1,1,0,1,1,1,Food Poisoning
+0,0,1,1,0,1,1,1,0,0,0,Heart Disease
+0,0,1,1,0,1,1,1,0,0,1,Heart Disease
+0,0,1,1,0,1,1,1,0,1,0,Heart Disease
+0,0,1,1,0,1,1,1,0,1,1,Heart Disease
+0,0,1,1,0,1,1,1,1,0,0,Heart Disease
+0,0,1,1,0,1,1,1,1,0,1,Heart Disease
+0,0,1,1,0,1,1,1,1,1,0,Heart Disease
+0,0,1,1,0,1,1,1,1,1,1,Heart Disease
+0,0,1,1,1,0,0,0,0,0,0,Allergies
+0,0,1,1,1,0,0,0,0,0,1,Food Poisoning
+0,0,1,1,1,0,0,0,0,1,0,Allergies
+0,0,1,1,1,0,0,0,0,1,1,Food Poisoning
+0,0,1,1,1,0,0,0,1,0,0,Muscle Strain
+0,0,1,1,1,0,0,0,1,0,1,Food Poisoning
+0,0,1,1,1,0,0,0,1,1,0,Muscle Strain
+0,0,1,1,1,0,0,0,1,1,1,Food Poisoning
+0,0,1,1,1,0,0,1,0,0,0,Allergies
+0,0,1,1,1,0,0,1,0,0,1,Food Poisoning
+0,0,1,1,1,0,0,1,0,1,0,Allergies
+0,0,1,1,1,0,0,1,0,1,1,Food Poisoning
+0,0,1,1,1,0,0,1,1,0,0,Allergies
+0,0,1,1,1,0,0,1,1,0,1,Food Poisoning
+0,0,1,1,1,0,0,1,1,1,0,Allergies
+0,0,1,1,1,0,0,1,1,1,1,Food Poisoning
+0,0,1,1,1,0,1,0,0,0,0,Allergies
+0,0,1,1,1,0,1,0,0,0,1,Food Poisoning
+0,0,1,1,1,0,1,0,0,1,0,Allergies
+0,0,1,1,1,0,1,0,0,1,1,Food Poisoning
+0,0,1,1,1,0,1,0,1,0,0,Allergies
+0,0,1,1,1,0,1,0,1,0,1,Food Poisoning
+0,0,1,1,1,0,1,0,1,1,0,Allergies
+0,0,1,1,1,0,1,0,1,1,1,Food Poisoning
+0,0,1,1,1,0,1,1,0,0,0,Heart Disease
+0,0,1,1,1,0,1,1,0,0,1,Heart Disease
+0,0,1,1,1,0,1,1,0,1,0,Heart Disease
+0,0,1,1,1,0,1,1,0,1,1,Heart Disease
+0,0,1,1,1,0,1,1,1,0,0,Heart Disease
+0,0,1,1,1,0,1,1,1,0,1,Heart Disease
+0,0,1,1,1,0,1,1,1,1,0,Heart Disease
+0,0,1,1,1,0,1,1,1,1,1,Heart Disease
+0,0,1,1,1,1,0,0,0,0,0,Common Cold
+0,0,1,1,1,1,0,0,0,0,1,Food Poisoning
+0,0,1,1,1,1,0,0,0,1,0,Common Cold
+0,0,1,1,1,1,0,0,0,1,1,Food Poisoning
+0,0,1,1,1,1,0,0,1,0,0,Common Cold
+0,0,1,1,1,1,0,0,1,0,1,Food Poisoning
+0,0,1,1,1,1,0,0,1,1,0,Common Cold
+0,0,1,1,1,1,0,0,1,1,1,Food Poisoning
+0,0,1,1,1,1,0,1,0,0,0,Common Cold
+0,0,1,1,1,1,0,1,0,0,1,Food Poisoning
+0,0,1,1,1,1,0,1,0,1,0,Common Cold
+0,0,1,1,1,1,0,1,0,1,1,Food Poisoning
+0,0,1,1,1,1,0,1,1,0,0,Common Cold
+0,0,1,1,1,1,0,1,1,0,1,Food Poisoning
+0,0,1,1,1,1,0,1,1,1,0,Common Cold
+0,0,1,1,1,1,0,1,1,1,1,Food Poisoning
+0,0,1,1,1,1,1,0,0,0,0,Common Cold
+0,0,1,1,1,1,1,0,0,0,1,Food Poisoning
+0,0,1,1,1,1,1,0,0,1,0,Common Cold
+0,0,1,1,1,1,1,0,0,1,1,Food Poisoning
+0,0,1,1,1,1,1,0,1,0,0,Common Cold
+0,0,1,1,1,1,1,0,1,0,1,Food Poisoning
+0,0,1,1,1,1,1,0,1,1,0,Common Cold
+0,0,1,1,1,1,1,0,1,1,1,Food Poisoning
+0,0,1,1,1,1,1,1,0,0,0,Heart Disease
+0,0,1,1,1,1,1,1,0,0,1,Heart Disease
+0,0,1,1,1,1,1,1,0,1,0,Heart Disease
+0,0,1,1,1,1,1,1,0,1,1,Heart Disease
+0,0,1,1,1,1,1,1,1,0,0,Heart Disease
+0,0,1,1,1,1,1,1,1,0,1,Heart Disease
+0,0,1,1,1,1,1,1,1,1,0,Heart Disease
+0,0,1,1,1,1,1,1,1,1,1,Heart Disease
+0,1,0,0,0,0,0,0,0,0,0,Infection/Other
+0,1,0,0,0,0,0,0,0,0,1,Food Poisoning
+0,1,0,0,0,0,0,0,0,1,0,Infection/Other
+0,1,0,0,0,0,0,0,0,1,1,Food Poisoning
+0,1,0,0,0,0,0,0,1,0,0,Muscle Strain
+0,1,0,0,0,0,0,0,1,0,1,Food Poisoning
+0,1,0,0,0,0,0,0,1,1,0,Muscle Strain
+0,1,0,0,0,0,0,0,1,1,1,Food Poisoning
+0,1,0,0,0,0,0,1,0,0,0,Asthma
+0,1,0,0,0,0,0,1,0,0,1,Asthma
+0,1,0,0,0,0,0,1,0,1,0,Asthma
+0,1,0,0,0,0,0,1,0,1,1,Asthma
+0,1,0,0,0,0,0,1,1,0,0,Asthma
+0,1,0,0,0,0,0,1,1,0,1,Asthma
+0,1,0,0,0,0,0,1,1,1,0,Asthma
+0,1,0,0,0,0,0,1,1,1,1,Asthma
+0,1,0,0,0,0,1,0,0,0,0,Infection/Other
+0,1,0,0,0,0,1,0,0,0,1,Food Poisoning
+0,1,0,0,0,0,1,0,0,1,0,Infection/Other
+0,1,0,0,0,0,1,0,0,1,1,Food Poisoning
+0,1,0,0,0,0,1,0,1,0,0,Infection/Other
+0,1,0,0,0,0,1,0,1,0,1,Food Poisoning
+0,1,0,0,0,0,1,0,1,1,0,Infection/Other
+0,1,0,0,0,0,1,0,1,1,1,Food Poisoning
+0,1,0,0,0,0,1,1,0,0,0,Heart Disease
+0,1,0,0,0,0,1,1,0,0,1,Heart Disease
+0,1,0,0,0,0,1,1,0,1,0,Heart Disease
+0,1,0,0,0,0,1,1,0,1,1,Heart Disease
+0,1,0,0,0,0,1,1,1,0,0,Heart Disease
+0,1,0,0,0,0,1,1,1,0,1,Heart Disease
+0,1,0,0,0,0,1,1,1,1,0,Heart Disease
+0,1,0,0,0,0,1,1,1,1,1,Heart Disease
+0,1,0,0,0,1,0,0,0,0,0,Infection/Other
+0,1,0,0,0,1,0,0,0,0,1,Food Poisoning
+0,1,0,0,0,1,0,0,0,1,0,Infection/Other
+0,1,0,0,0,1,0,0,0,1,1,Food Poisoning
+0,1,0,0,0,1,0,0,1,0,0,Muscle Strain
+0,1,0,0,0,1,0,0,1,0,1,Food Poisoning
+0,1,0,0,0,1,0,0,1,1,0,Muscle Strain
+0,1,0,0,0,1,0,0,1,1,1,Food Poisoning
+0,1,0,0,0,1,0,1,0,0,0,Asthma
+0,1,0,0,0,1,0,1,0,0,1,Asthma
+0,1,0,0,0,1,0,1,0,1,0,Asthma
+0,1,0,0,0,1,0,1,0,1,1,Asthma
+0,1,0,0,0,1,0,1,1,0,0,Asthma
+0,1,0,0,0,1,0,1,1,0,1,Asthma
+0,1,0,0,0,1,0,1,1,1,0,Asthma
+0,1,0,0,0,1,0,1,1,1,1,Asthma
+0,1,0,0,0,1,1,0,0,0,0,Infection/Other
+0,1,0,0,0,1,1,0,0,0,1,Food Poisoning
+0,1,0,0,0,1,1,0,0,1,0,Infection/Other
+0,1,0,0,0,1,1,0,0,1,1,Food Poisoning
+0,1,0,0,0,1,1,0,1,0,0,Infection/Other
+0,1,0,0,0,1,1,0,1,0,1,Food Poisoning
+0,1,0,0,0,1,1,0,1,1,0,Infection/Other
+0,1,0,0,0,1,1,0,1,1,1,Food Poisoning
+0,1,0,0,0,1,1,1,0,0,0,Heart Disease
+0,1,0,0,0,1,1,1,0,0,1,Heart Disease
+0,1,0,0,0,1,1,1,0,1,0,Heart Disease
+0,1,0,0,0,1,1,1,0,1,1,Heart Disease
+0,1,0,0,0,1,1,1,1,0,0,Heart Disease
+0,1,0,0,0,1,1,1,1,0,1,Heart Disease
+0,1,0,0,0,1,1,1,1,1,0,Heart Disease
+0,1,0,0,0,1,1,1,1,1,1,Heart Disease
+0,1,0,0,1,0,0,0,0,0,0,Infection/Other
+0,1,0,0,1,0,0,0,0,0,1,Food Poisoning
+0,1,0,0,1,0,0,0,0,1,0,Infection/Other
+0,1,0,0,1,0,0,0,0,1,1,Food Poisoning
+0,1,0,0,1,0,0,0,1,0,0,Muscle Strain
+0,1,0,0,1,0,0,0,1,0,1,Food Poisoning
+0,1,0,0,1,0,0,0,1,1,0,Muscle Strain
+0,1,0,0,1,0,0,0,1,1,1,Food Poisoning
+0,1,0,0,1,0,0,1,0,0,0,Asthma
+0,1,0,0,1,0,0,1,0,0,1,Asthma
+0,1,0,0,1,0,0,1,0,1,0,Asthma
+0,1,0,0,1,0,0,1,0,1,1,Asthma
+0,1,0,0,1,0,0,1,1,0,0,Asthma
+0,1,0,0,1,0,0,1,1,0,1,Asthma
+0,1,0,0,1,0,0,1,1,1,0,Asthma
+0,1,0,0,1,0,0,1,1,1,1,Asthma
+0,1,0,0,1,0,1,0,0,0,0,Infection/Other
+0,1,0,0,1,0,1,0,0,0,1,Food Poisoning
+0,1,0,0,1,0,1,0,0,1,0,Infection/Other
+0,1,0,0,1,0,1,0,0,1,1,Food Poisoning
+0,1,0,0,1,0,1,0,1,0,0,Infection/Other
+0,1,0,0,1,0,1,0,1,0,1,Food Poisoning
+0,1,0,0,1,0,1,0,1,1,0,Infection/Other
+0,1,0,0,1,0,1,0,1,1,1,Food Poisoning
+0,1,0,0,1,0,1,1,0,0,0,Heart Disease
+0,1,0,0,1,0,1,1,0,0,1,Heart Disease
+0,1,0,0,1,0,1,1,0,1,0,Heart Disease
+0,1,0,0,1,0,1,1,0,1,1,Heart Disease
+0,1,0,0,1,0,1,1,1,0,0,Heart Disease
+0,1,0,0,1,0,1,1,1,0,1,Heart Disease
+0,1,0,0,1,0,1,1,1,1,0,Heart Disease
+0,1,0,0,1,0,1,1,1,1,1,Heart Disease
+0,1,0,0,1,1,0,0,0,0,0,Common Cold
+0,1,0,0,1,1,0,0,0,0,1,Food Poisoning
+0,1,0,0,1,1,0,0,0,1,0,Common Cold
+0,1,0,0,1,1,0,0,0,1,1,Food Poisoning
+0,1,0,0,1,1,0,0,1,0,0,Common Cold
+0,1,0,0,1,1,0,0,1,0,1,Food Poisoning
+0,1,0,0,1,1,0,0,1,1,0,Common Cold
+0,1,0,0,1,1,0,0,1,1,1,Food Poisoning
+0,1,0,0,1,1,0,1,0,0,0,Asthma
+0,1,0,0,1,1,0,1,0,0,1,Asthma
+0,1,0,0,1,1,0,1,0,1,0,Asthma
+0,1,0,0,1,1,0,1,0,1,1,Asthma
+0,1,0,0,1,1,0,1,1,0,0,Asthma
+0,1,0,0,1,1,0,1,1,0,1,Asthma
+0,1,0,0,1,1,0,1,1,1,0,Asthma
+0,1,0,0,1,1,0,1,1,1,1,Asthma
+0,1,0,0,1,1,1,0,0,0,0,Common Cold
+0,1,0,0,1,1,1,0,0,0,1,Food Poisoning
+0,1,0,0,1,1,1,0,0,1,0,Common Cold
+0,1,0,0,1,1,1,0,0,1,1,Food Poisoning
+0,1,0,0,1,1,1,0,1,0,0,Common Cold
+0,1,0,0,1,1,1,0,1,0,1,Food Poisoning
+0,1,0,0,1,1,1,0,1,1,0,Common Cold
+0,1,0,0,1,1,1,0,1,1,1,Food Poisoning
+0,1,0,0,1,1,1,1,0,0,0,Heart Disease
+0,1,0,0,1,1,1,1,0,0,1,Heart Disease
+0,1,0,0,1,1,1,1,0,1,0,Heart Disease
+0,1,0,0,1,1,1,1,0,1,1,Heart Disease
+0,1,0,0,1,1,1,1,1,0,0,Heart Disease
+0,1,0,0,1,1,1,1,1,0,1,Heart Disease
+0,1,0,0,1,1,1,1,1,1,0,Heart Disease
+0,1,0,0,1,1,1,1,1,1,1,Heart Disease
+0,1,0,1,0,0,0,0,0,0,0,Infection/Other
+0,1,0,1,0,0,0,0,0,0,1,Food Poisoning
+0,1,0,1,0,0,0,0,0,1,0,Infection/Other
+0,1,0,1,0,0,0,0,0,1,1,Food Poisoning
+0,1,0,1,0,0,0,0,1,0,0,Muscle Strain
+0,1,0,1,0,0,0,0,1,0,1,Food Poisoning
+0,1,0,1,0,0,0,0,1,1,0,Muscle Strain
+0,1,0,1,0,0,0,0,1,1,1,Food Poisoning
+0,1,0,1,0,0,0,1,0,0,0,Asthma
+0,1,0,1,0,0,0,1,0,0,1,Asthma
+0,1,0,1,0,0,0,1,0,1,0,Asthma
+0,1,0,1,0,0,0,1,0,1,1,Asthma
+0,1,0,1,0,0,0,1,1,0,0,Asthma
+0,1,0,1,0,0,0,1,1,0,1,Asthma
+0,1,0,1,0,0,0,1,1,1,0,Asthma
+0,1,0,1,0,0,0,1,1,1,1,Asthma
+0,1,0,1,0,0,1,0,0,0,0,Infection/Other
+0,1,0,1,0,0,1,0,0,0,1,Food Poisoning
+0,1,0,1,0,0,1,0,0,1,0,Infection/Other
+0,1,0,1,0,0,1,0,0,1,1,Food Poisoning
+0,1,0,1,0,0,1,0,1,0,0,Infection/Other
+0,1,0,1,0,0,1,0,1,0,1,Food Poisoning
+0,1,0,1,0,0,1,0,1,1,0,Infection/Other
+0,1,0,1,0,0,1,0,1,1,1,Food Poisoning
+0,1,0,1,0,0,1,1,0,0,0,Heart Disease
+0,1,0,1,0,0,1,1,0,0,1,Heart Disease
+0,1,0,1,0,0,1,1,0,1,0,Heart Disease
+0,1,0,1,0,0,1,1,0,1,1,Heart Disease
+0,1,0,1,0,0,1,1,1,0,0,Heart Disease
+0,1,0,1,0,0,1,1,1,0,1,Heart Disease
+0,1,0,1,0,0,1,1,1,1,0,Heart Disease
+0,1,0,1,0,0,1,1,1,1,1,Heart Disease
+0,1,0,1,0,1,0,0,0,0,0,Infection/Other
+0,1,0,1,0,1,0,0,0,0,1,Food Poisoning
+0,1,0,1,0,1,0,0,0,1,0,Infection/Other
+0,1,0,1,0,1,0,0,0,1,1,Food Poisoning
+0,1,0,1,0,1,0,0,1,0,0,Muscle Strain
+0,1,0,1,0,1,0,0,1,0,1,Food Poisoning
+0,1,0,1,0,1,0,0,1,1,0,Muscle Strain
+0,1,0,1,0,1,0,0,1,1,1,Food Poisoning
+0,1,0,1,0,1,0,1,0,0,0,Asthma
+0,1,0,1,0,1,0,1,0,0,1,Asthma
+0,1,0,1,0,1,0,1,0,1,0,Asthma
+0,1,0,1,0,1,0,1,0,1,1,Asthma
+0,1,0,1,0,1,0,1,1,0,0,Asthma
+0,1,0,1,0,1,0,1,1,0,1,Asthma
+0,1,0,1,0,1,0,1,1,1,0,Asthma
+0,1,0,1,0,1,0,1,1,1,1,Asthma
+0,1,0,1,0,1,1,0,0,0,0,Infection/Other
+0,1,0,1,0,1,1,0,0,0,1,Food Poisoning
+0,1,0,1,0,1,1,0,0,1,0,Infection/Other
+0,1,0,1,0,1,1,0,0,1,1,Food Poisoning
+0,1,0,1,0,1,1,0,1,0,0,Infection/Other
+0,1,0,1,0,1,1,0,1,0,1,Food Poisoning
+0,1,0,1,0,1,1,0,1,1,0,Infection/Other
+0,1,0,1,0,1,1,0,1,1,1,Food Poisoning
+0,1,0,1,0,1,1,1,0,0,0,Heart Disease
+0,1,0,1,0,1,1,1,0,0,1,Heart Disease
+0,1,0,1,0,1,1,1,0,1,0,Heart Disease
+0,1,0,1,0,1,1,1,0,1,1,Heart Disease
+0,1,0,1,0,1,1,1,1,0,0,Heart Disease
+0,1,0,1,0,1,1,1,1,0,1,Heart Disease
+0,1,0,1,0,1,1,1,1,1,0,Heart Disease
+0,1,0,1,0,1,1,1,1,1,1,Heart Disease
+0,1,0,1,1,0,0,0,0,0,0,Infection/Other
+0,1,0,1,1,0,0,0,0,0,1,Food Poisoning
+0,1,0,1,1,0,0,0,0,1,0,Infection/Other
+0,1,0,1,1,0,0,0,0,1,1,Food Poisoning
+0,1,0,1,1,0,0,0,1,0,0,Muscle Strain
+0,1,0,1,1,0,0,0,1,0,1,Food Poisoning
+0,1,0,1,1,0,0,0,1,1,0,Muscle Strain
+0,1,0,1,1,0,0,0,1,1,1,Food Poisoning
+0,1,0,1,1,0,0,1,0,0,0,Asthma
+0,1,0,1,1,0,0,1,0,0,1,Asthma
+0,1,0,1,1,0,0,1,0,1,0,Asthma
+0,1,0,1,1,0,0,1,0,1,1,Asthma
+0,1,0,1,1,0,0,1,1,0,0,Asthma
+0,1,0,1,1,0,0,1,1,0,1,Asthma
+0,1,0,1,1,0,0,1,1,1,0,Asthma
+0,1,0,1,1,0,0,1,1,1,1,Asthma
+0,1,0,1,1,0,1,0,0,0,0,Infection/Other
+0,1,0,1,1,0,1,0,0,0,1,Food Poisoning
+0,1,0,1,1,0,1,0,0,1,0,Infection/Other
+0,1,0,1,1,0,1,0,0,1,1,Food Poisoning
+0,1,0,1,1,0,1,0,1,0,0,Infection/Other
+0,1,0,1,1,0,1,0,1,0,1,Food Poisoning
+0,1,0,1,1,0,1,0,1,1,0,Infection/Other
+0,1,0,1,1,0,1,0,1,1,1,Food Poisoning
+0,1,0,1,1,0,1,1,0,0,0,Heart Disease
+0,1,0,1,1,0,1,1,0,0,1,Heart Disease
+0,1,0,1,1,0,1,1,0,1,0,Heart Disease
+0,1,0,1,1,0,1,1,0,1,1,Heart Disease
+0,1,0,1,1,0,1,1,1,0,0,Heart Disease
+0,1,0,1,1,0,1,1,1,0,1,Heart Disease
+0,1,0,1,1,0,1,1,1,1,0,Heart Disease
+0,1,0,1,1,0,1,1,1,1,1,Heart Disease
+0,1,0,1,1,1,0,0,0,0,0,Common Cold
+0,1,0,1,1,1,0,0,0,0,1,Food Poisoning
+0,1,0,1,1,1,0,0,0,1,0,Common Cold
+0,1,0,1,1,1,0,0,0,1,1,Food Poisoning
+0,1,0,1,1,1,0,0,1,0,0,Common Cold
+0,1,0,1,1,1,0,0,1,0,1,Food Poisoning
+0,1,0,1,1,1,0,0,1,1,0,Common Cold
+0,1,0,1,1,1,0,0,1,1,1,Food Poisoning
+0,1,0,1,1,1,0,1,0,0,0,Asthma
+0,1,0,1,1,1,0,1,0,0,1,Asthma
+0,1,0,1,1,1,0,1,0,1,0,Asthma
+0,1,0,1,1,1,0,1,0,1,1,Asthma
+0,1,0,1,1,1,0,1,1,0,0,Asthma
+0,1,0,1,1,1,0,1,1,0,1,Asthma
+0,1,0,1,1,1,0,1,1,1,0,Asthma
+0,1,0,1,1,1,0,1,1,1,1,Asthma
+0,1,0,1,1,1,1,0,0,0,0,Common Cold
+0,1,0,1,1,1,1,0,0,0,1,Food Poisoning
+0,1,0,1,1,1,1,0,0,1,0,Common Cold
+0,1,0,1,1,1,1,0,0,1,1,Food Poisoning
+0,1,0,1,1,1,1,0,1,0,0,Common Cold
+0,1,0,1,1,1,1,0,1,0,1,Food Poisoning
+0,1,0,1,1,1,1,0,1,1,0,Common Cold
+0,1,0,1,1,1,1,0,1,1,1,Food Poisoning
+0,1,0,1,1,1,1,1,0,0,0,Heart Disease
+0,1,0,1,1,1,1,1,0,0,1,Heart Disease
+0,1,0,1,1,1,1,1,0,1,0,Heart Disease
+0,1,0,1,1,1,1,1,0,1,1,Heart Disease
+0,1,0,1,1,1,1,1,1,0,0,Heart Disease
+0,1,0,1,1,1,1,1,1,0,1,Heart Disease
+0,1,0,1,1,1,1,1,1,1,0,Heart Disease
+0,1,0,1,1,1,1,1,1,1,1,Heart Disease
+0,1,1,0,0,0,0,0,0,0,0,Infection/Other
+0,1,1,0,0,0,0,0,0,0,1,Food Poisoning
+0,1,1,0,0,0,0,0,0,1,0,Infection/Other
+0,1,1,0,0,0,0,0,0,1,1,Food Poisoning
+0,1,1,0,0,0,0,0,1,0,0,Muscle Strain
+0,1,1,0,0,0,0,0,1,0,1,Food Poisoning
+0,1,1,0,0,0,0,0,1,1,0,Muscle Strain
+0,1,1,0,0,0,0,0,1,1,1,Food Poisoning
+0,1,1,0,0,0,0,1,0,0,0,Asthma
+0,1,1,0,0,0,0,1,0,0,1,Asthma
+0,1,1,0,0,0,0,1,0,1,0,Asthma
+0,1,1,0,0,0,0,1,0,1,1,Asthma
+0,1,1,0,0,0,0,1,1,0,0,Asthma
+0,1,1,0,0,0,0,1,1,0,1,Asthma
+0,1,1,0,0,0,0,1,1,1,0,Asthma
+0,1,1,0,0,0,0,1,1,1,1,Asthma
+0,1,1,0,0,0,1,0,0,0,0,Infection/Other
+0,1,1,0,0,0,1,0,0,0,1,Food Poisoning
+0,1,1,0,0,0,1,0,0,1,0,Infection/Other
+0,1,1,0,0,0,1,0,0,1,1,Food Poisoning
+0,1,1,0,0,0,1,0,1,0,0,Infection/Other
+0,1,1,0,0,0,1,0,1,0,1,Food Poisoning
+0,1,1,0,0,0,1,0,1,1,0,Infection/Other
+0,1,1,0,0,0,1,0,1,1,1,Food Poisoning
+0,1,1,0,0,0,1,1,0,0,0,Heart Disease
+0,1,1,0,0,0,1,1,0,0,1,Heart Disease
+0,1,1,0,0,0,1,1,0,1,0,Heart Disease
+0,1,1,0,0,0,1,1,0,1,1,Heart Disease
+0,1,1,0,0,0,1,1,1,0,0,Heart Disease
+0,1,1,0,0,0,1,1,1,0,1,Heart Disease
+0,1,1,0,0,0,1,1,1,1,0,Heart Disease
+0,1,1,0,0,0,1,1,1,1,1,Heart Disease
+0,1,1,0,0,1,0,0,0,0,0,Infection/Other
+0,1,1,0,0,1,0,0,0,0,1,Food Poisoning
+0,1,1,0,0,1,0,0,0,1,0,Infection/Other
+0,1,1,0,0,1,0,0,0,1,1,Food Poisoning
+0,1,1,0,0,1,0,0,1,0,0,Muscle Strain
+0,1,1,0,0,1,0,0,1,0,1,Food Poisoning
+0,1,1,0,0,1,0,0,1,1,0,Muscle Strain
+0,1,1,0,0,1,0,0,1,1,1,Food Poisoning
+0,1,1,0,0,1,0,1,0,0,0,Asthma
+0,1,1,0,0,1,0,1,0,0,1,Asthma
+0,1,1,0,0,1,0,1,0,1,0,Asthma
+0,1,1,0,0,1,0,1,0,1,1,Asthma
+0,1,1,0,0,1,0,1,1,0,0,Asthma
+0,1,1,0,0,1,0,1,1,0,1,Asthma
+0,1,1,0,0,1,0,1,1,1,0,Asthma
+0,1,1,0,0,1,0,1,1,1,1,Asthma
+0,1,1,0,0,1,1,0,0,0,0,Infection/Other
+0,1,1,0,0,1,1,0,0,0,1,Food Poisoning
+0,1,1,0,0,1,1,0,0,1,0,Infection/Other
+0,1,1,0,0,1,1,0,0,1,1,Food Poisoning
+0,1,1,0,0,1,1,0,1,0,0,Infection/Other
+0,1,1,0,0,1,1,0,1,0,1,Food Poisoning
+0,1,1,0,0,1,1,0,1,1,0,Infection/Other
+0,1,1,0,0,1,1,0,1,1,1,Food Poisoning
+0,1,1,0,0,1,1,1,0,0,0,Heart Disease
+0,1,1,0,0,1,1,1,0,0,1,Heart Disease
+0,1,1,0,0,1,1,1,0,1,0,Heart Disease
+0,1,1,0,0,1,1,1,0,1,1,Heart Disease
+0,1,1,0,0,1,1,1,1,0,0,Heart Disease
+0,1,1,0,0,1,1,1,1,0,1,Heart Disease
+0,1,1,0,0,1,1,1,1,1,0,Heart Disease
+0,1,1,0,0,1,1,1,1,1,1,Heart Disease
+0,1,1,0,1,0,0,0,0,0,0,Infection/Other
+0,1,1,0,1,0,0,0,0,0,1,Food Poisoning
+0,1,1,0,1,0,0,0,0,1,0,Infection/Other
+0,1,1,0,1,0,0,0,0,1,1,Food Poisoning
+0,1,1,0,1,0,0,0,1,0,0,Muscle Strain
+0,1,1,0,1,0,0,0,1,0,1,Food Poisoning
+0,1,1,0,1,0,0,0,1,1,0,Muscle Strain
+0,1,1,0,1,0,0,0,1,1,1,Food Poisoning
+0,1,1,0,1,0,0,1,0,0,0,Asthma
+0,1,1,0,1,0,0,1,0,0,1,Asthma
+0,1,1,0,1,0,0,1,0,1,0,Asthma
+0,1,1,0,1,0,0,1,0,1,1,Asthma
+0,1,1,0,1,0,0,1,1,0,0,Asthma
+0,1,1,0,1,0,0,1,1,0,1,Asthma
+0,1,1,0,1,0,0,1,1,1,0,Asthma
+0,1,1,0,1,0,0,1,1,1,1,Asthma
+0,1,1,0,1,0,1,0,0,0,0,Infection/Other
+0,1,1,0,1,0,1,0,0,0,1,Food Poisoning
+0,1,1,0,1,0,1,0,0,1,0,Infection/Other
+0,1,1,0,1,0,1,0,0,1,1,Food Poisoning
+0,1,1,0,1,0,1,0,1,0,0,Infection/Other
+0,1,1,0,1,0,1,0,1,0,1,Food Poisoning
+0,1,1,0,1,0,1,0,1,1,0,Infection/Other
+0,1,1,0,1,0,1,0,1,1,1,Food Poisoning
+0,1,1,0,1,0,1,1,0,0,0,Heart Disease
+0,1,1,0,1,0,1,1,0,0,1,Heart Disease
+0,1,1,0,1,0,1,1,0,1,0,Heart Disease
+0,1,1,0,1,0,1,1,0,1,1,Heart Disease
+0,1,1,0,1,0,1,1,1,0,0,Heart Disease
+0,1,1,0,1,0,1,1,1,0,1,Heart Disease
+0,1,1,0,1,0,1,1,1,1,0,Heart Disease
+0,1,1,0,1,0,1,1,1,1,1,Heart Disease
+0,1,1,0,1,1,0,0,0,0,0,Common Cold
+0,1,1,0,1,1,0,0,0,0,1,Food Poisoning
+0,1,1,0,1,1,0,0,0,1,0,Common Cold
+0,1,1,0,1,1,0,0,0,1,1,Food Poisoning
+0,1,1,0,1,1,0,0,1,0,0,Common Cold
+0,1,1,0,1,1,0,0,1,0,1,Food Poisoning
+0,1,1,0,1,1,0,0,1,1,0,Common Cold
+0,1,1,0,1,1,0,0,1,1,1,Food Poisoning
+0,1,1,0,1,1,0,1,0,0,0,Asthma
+0,1,1,0,1,1,0,1,0,0,1,Asthma
+0,1,1,0,1,1,0,1,0,1,0,Asthma
+0,1,1,0,1,1,0,1,0,1,1,Asthma
+0,1,1,0,1,1,0,1,1,0,0,Asthma
+0,1,1,0,1,1,0,1,1,0,1,Asthma
+0,1,1,0,1,1,0,1,1,1,0,Asthma
+0,1,1,0,1,1,0,1,1,1,1,Asthma
+0,1,1,0,1,1,1,0,0,0,0,Common Cold
+0,1,1,0,1,1,1,0,0,0,1,Food Poisoning
+0,1,1,0,1,1,1,0,0,1,0,Common Cold
+0,1,1,0,1,1,1,0,0,1,1,Food Poisoning
+0,1,1,0,1,1,1,0,1,0,0,Common Cold
+0,1,1,0,1,1,1,0,1,0,1,Food Poisoning
+0,1,1,0,1,1,1,0,1,1,0,Common Cold
+0,1,1,0,1,1,1,0,1,1,1,Food Poisoning
+0,1,1,0,1,1,1,1,0,0,0,Heart Disease
+0,1,1,0,1,1,1,1,0,0,1,Heart Disease
+0,1,1,0,1,1,1,1,0,1,0,Heart Disease
+0,1,1,0,1,1,1,1,0,1,1,Heart Disease
+0,1,1,0,1,1,1,1,1,0,0,Heart Disease
+0,1,1,0,1,1,1,1,1,0,1,Heart Disease
+0,1,1,0,1,1,1,1,1,1,0,Heart Disease
+0,1,1,0,1,1,1,1,1,1,1,Heart Disease
+0,1,1,1,0,0,0,0,0,0,0,Infection/Other
+0,1,1,1,0,0,0,0,0,0,1,Food Poisoning
+0,1,1,1,0,0,0,0,0,1,0,Infection/Other
+0,1,1,1,0,0,0,0,0,1,1,Food Poisoning
+0,1,1,1,0,0,0,0,1,0,0,Muscle Strain
+0,1,1,1,0,0,0,0,1,0,1,Food Poisoning
+0,1,1,1,0,0,0,0,1,1,0,Muscle Strain
+0,1,1,1,0,0,0,0,1,1,1,Food Poisoning
+0,1,1,1,0,0,0,1,0,0,0,Asthma
+0,1,1,1,0,0,0,1,0,0,1,Asthma
+0,1,1,1,0,0,0,1,0,1,0,Asthma
+0,1,1,1,0,0,0,1,0,1,1,Asthma
+0,1,1,1,0,0,0,1,1,0,0,Asthma
+0,1,1,1,0,0,0,1,1,0,1,Asthma
+0,1,1,1,0,0,0,1,1,1,0,Asthma
+0,1,1,1,0,0,0,1,1,1,1,Asthma
+0,1,1,1,0,0,1,0,0,0,0,Infection/Other
+0,1,1,1,0,0,1,0,0,0,1,Food Poisoning
+0,1,1,1,0,0,1,0,0,1,0,Infection/Other
+0,1,1,1,0,0,1,0,0,1,1,Food Poisoning
+0,1,1,1,0,0,1,0,1,0,0,Infection/Other
+0,1,1,1,0,0,1,0,1,0,1,Food Poisoning
+0,1,1,1,0,0,1,0,1,1,0,Infection/Other
+0,1,1,1,0,0,1,0,1,1,1,Food Poisoning
+0,1,1,1,0,0,1,1,0,0,0,Heart Disease
+0,1,1,1,0,0,1,1,0,0,1,Heart Disease
+0,1,1,1,0,0,1,1,0,1,0,Heart Disease
+0,1,1,1,0,0,1,1,0,1,1,Heart Disease
+0,1,1,1,0,0,1,1,1,0,0,Heart Disease
+0,1,1,1,0,0,1,1,1,0,1,Heart Disease
+0,1,1,1,0,0,1,1,1,1,0,Heart Disease
+0,1,1,1,0,0,1,1,1,1,1,Heart Disease
+0,1,1,1,0,1,0,0,0,0,0,Infection/Other
+0,1,1,1,0,1,0,0,0,0,1,Food Poisoning
+0,1,1,1,0,1,0,0,0,1,0,Infection/Other
+0,1,1,1,0,1,0,0,0,1,1,Food Poisoning
+0,1,1,1,0,1,0,0,1,0,0,Muscle Strain
+0,1,1,1,0,1,0,0,1,0,1,Food Poisoning
+0,1,1,1,0,1,0,0,1,1,0,Muscle Strain
+0,1,1,1,0,1,0,0,1,1,1,Food Poisoning
+0,1,1,1,0,1,0,1,0,0,0,Asthma
+0,1,1,1,0,1,0,1,0,0,1,Asthma
+0,1,1,1,0,1,0,1,0,1,0,Asthma
+0,1,1,1,0,1,0,1,0,1,1,Asthma
+0,1,1,1,0,1,0,1,1,0,0,Asthma
+0,1,1,1,0,1,0,1,1,0,1,Asthma
+0,1,1,1,0,1,0,1,1,1,0,Asthma
+0,1,1,1,0,1,0,1,1,1,1,Asthma
+0,1,1,1,0,1,1,0,0,0,0,Infection/Other
+0,1,1,1,0,1,1,0,0,0,1,Food Poisoning
+0,1,1,1,0,1,1,0,0,1,0,Infection/Other
+0,1,1,1,0,1,1,0,0,1,1,Food Poisoning
+0,1,1,1,0,1,1,0,1,0,0,Infection/Other
+0,1,1,1,0,1,1,0,1,0,1,Food Poisoning
+0,1,1,1,0,1,1,0,1,1,0,Infection/Other
+0,1,1,1,0,1,1,0,1,1,1,Food Poisoning
+0,1,1,1,0,1,1,1,0,0,0,Heart Disease
+0,1,1,1,0,1,1,1,0,0,1,Heart Disease
+0,1,1,1,0,1,1,1,0,1,0,Heart Disease
+0,1,1,1,0,1,1,1,0,1,1,Heart Disease
+0,1,1,1,0,1,1,1,1,0,0,Heart Disease
+0,1,1,1,0,1,1,1,1,0,1,Heart Disease
+0,1,1,1,0,1,1,1,1,1,0,Heart Disease
+0,1,1,1,0,1,1,1,1,1,1,Heart Disease
+0,1,1,1,1,0,0,0,0,0,0,Infection/Other
+0,1,1,1,1,0,0,0,0,0,1,Food Poisoning
+0,1,1,1,1,0,0,0,0,1,0,Infection/Other
+0,1,1,1,1,0,0,0,0,1,1,Food Poisoning
+0,1,1,1,1,0,0,0,1,0,0,Muscle Strain
+0,1,1,1,1,0,0,0,1,0,1,Food Poisoning
+0,1,1,1,1,0,0,0,1,1,0,Muscle Strain
+0,1,1,1,1,0,0,0,1,1,1,Food Poisoning
+0,1,1,1,1,0,0,1,0,0,0,Asthma
+0,1,1,1,1,0,0,1,0,0,1,Asthma
+0,1,1,1,1,0,0,1,0,1,0,Asthma
+0,1,1,1,1,0,0,1,0,1,1,Asthma
+0,1,1,1,1,0,0,1,1,0,0,Asthma
+0,1,1,1,1,0,0,1,1,0,1,Asthma
+0,1,1,1,1,0,0,1,1,1,0,Asthma
+0,1,1,1,1,0,0,1,1,1,1,Asthma
+0,1,1,1,1,0,1,0,0,0,0,Infection/Other
+0,1,1,1,1,0,1,0,0,0,1,Food Poisoning
+0,1,1,1,1,0,1,0,0,1,0,Infection/Other
+0,1,1,1,1,0,1,0,0,1,1,Food Poisoning
+0,1,1,1,1,0,1,0,1,0,0,Infection/Other
+0,1,1,1,1,0,1,0,1,0,1,Food Poisoning
+0,1,1,1,1,0,1,0,1,1,0,Infection/Other
+0,1,1,1,1,0,1,0,1,1,1,Food Poisoning
+0,1,1,1,1,0,1,1,0,0,0,Heart Disease
+0,1,1,1,1,0,1,1,0,0,1,Heart Disease
+0,1,1,1,1,0,1,1,0,1,0,Heart Disease
+0,1,1,1,1,0,1,1,0,1,1,Heart Disease
+0,1,1,1,1,0,1,1,1,0,0,Heart Disease
+0,1,1,1,1,0,1,1,1,0,1,Heart Disease
+0,1,1,1,1,0,1,1,1,1,0,Heart Disease
+0,1,1,1,1,0,1,1,1,1,1,Heart Disease
+0,1,1,1,1,1,0,0,0,0,0,Common Cold
+0,1,1,1,1,1,0,0,0,0,1,Food Poisoning
+0,1,1,1,1,1,0,0,0,1,0,Common Cold
+0,1,1,1,1,1,0,0,0,1,1,Food Poisoning
+0,1,1,1,1,1,0,0,1,0,0,Common Cold
+0,1,1,1,1,1,0,0,1,0,1,Food Poisoning
+0,1,1,1,1,1,0,0,1,1,0,Common Cold
+0,1,1,1,1,1,0,0,1,1,1,Food Poisoning
+0,1,1,1,1,1,0,1,0,0,0,Asthma
+0,1,1,1,1,1,0,1,0,0,1,Asthma
+0,1,1,1,1,1,0,1,0,1,0,Asthma
+0,1,1,1,1,1,0,1,0,1,1,Asthma
+0,1,1,1,1,1,0,1,1,0,0,Asthma
+0,1,1,1,1,1,0,1,1,0,1,Asthma
+0,1,1,1,1,1,0,1,1,1,0,Asthma
+0,1,1,1,1,1,0,1,1,1,1,Asthma
+0,1,1,1,1,1,1,0,0,0,0,Common Cold
+0,1,1,1,1,1,1,0,0,0,1,Food Poisoning
+0,1,1,1,1,1,1,0,0,1,0,Common Cold
+0,1,1,1,1,1,1,0,0,1,1,Food Poisoning
+0,1,1,1,1,1,1,0,1,0,0,Common Cold
+0,1,1,1,1,1,1,0,1,0,1,Food Poisoning
+0,1,1,1,1,1,1,0,1,1,0,Common Cold
+0,1,1,1,1,1,1,0,1,1,1,Food Poisoning
+0,1,1,1,1,1,1,1,0,0,0,Heart Disease
+0,1,1,1,1,1,1,1,0,0,1,Heart Disease
+0,1,1,1,1,1,1,1,0,1,0,Heart Disease
+0,1,1,1,1,1,1,1,0,1,1,Heart Disease
+0,1,1,1,1,1,1,1,1,0,0,Heart Disease
+0,1,1,1,1,1,1,1,1,0,1,Heart Disease
+0,1,1,1,1,1,1,1,1,1,0,Heart Disease
+0,1,1,1,1,1,1,1,1,1,1,Heart Disease
+1,0,0,0,0,0,0,0,0,0,0,Infection/Other
+1,0,0,0,0,0,0,0,0,0,1,Food Poisoning
+1,0,0,0,0,0,0,0,0,1,0,Infection/Other
+1,0,0,0,0,0,0,0,0,1,1,Food Poisoning
+1,0,0,0,0,0,0,0,1,0,0,Flu
+1,0,0,0,0,0,0,0,1,0,1,Food Poisoning
+1,0,0,0,0,0,0,0,1,1,0,Muscle Strain
+1,0,0,0,0,0,0,0,1,1,1,Food Poisoning
+1,0,0,0,0,0,0,1,0,0,0,Infection/Other
+1,0,0,0,0,0,0,1,0,0,1,Food Poisoning
+1,0,0,0,0,0,0,1,0,1,0,COVID-19
+1,0,0,0,0,0,0,1,0,1,1,COVID-19
+1,0,0,0,0,0,0,1,1,0,0,Flu
+1,0,0,0,0,0,0,1,1,0,1,Food Poisoning
+1,0,0,0,0,0,0,1,1,1,0,COVID-19
+1,0,0,0,0,0,0,1,1,1,1,COVID-19
+1,0,0,0,0,0,1,0,0,0,0,Infection/Other
+1,0,0,0,0,0,1,0,0,0,1,Food Poisoning
+1,0,0,0,0,0,1,0,0,1,0,Infection/Other
+1,0,0,0,0,0,1,0,0,1,1,Food Poisoning
+1,0,0,0,0,0,1,0,1,0,0,Flu
+1,0,0,0,0,0,1,0,1,0,1,Food Poisoning
+1,0,0,0,0,0,1,0,1,1,0,Infection/Other
+1,0,0,0,0,0,1,0,1,1,1,Food Poisoning
+1,0,0,0,0,0,1,1,0,0,0,Heart Disease
+1,0,0,0,0,0,1,1,0,0,1,Heart Disease
+1,0,0,0,0,0,1,1,0,1,0,COVID-19
+1,0,0,0,0,0,1,1,0,1,1,COVID-19
+1,0,0,0,0,0,1,1,1,0,0,Heart Disease
+1,0,0,0,0,0,1,1,1,0,1,Heart Disease
+1,0,0,0,0,0,1,1,1,1,0,COVID-19
+1,0,0,0,0,0,1,1,1,1,1,COVID-19
+1,0,0,0,0,1,0,0,0,0,0,Infection/Other
+1,0,0,0,0,1,0,0,0,0,1,Food Poisoning
+1,0,0,0,0,1,0,0,0,1,0,Infection/Other
+1,0,0,0,0,1,0,0,0,1,1,Food Poisoning
+1,0,0,0,0,1,0,0,1,0,0,Flu
+1,0,0,0,0,1,0,0,1,0,1,Food Poisoning
+1,0,0,0,0,1,0,0,1,1,0,Muscle Strain
+1,0,0,0,0,1,0,0,1,1,1,Food Poisoning
+1,0,0,0,0,1,0,1,0,0,0,Infection/Other
+1,0,0,0,0,1,0,1,0,0,1,Food Poisoning
+1,0,0,0,0,1,0,1,0,1,0,COVID-19
+1,0,0,0,0,1,0,1,0,1,1,COVID-19
+1,0,0,0,0,1,0,1,1,0,0,Flu
+1,0,0,0,0,1,0,1,1,0,1,Food Poisoning
+1,0,0,0,0,1,0,1,1,1,0,COVID-19
+1,0,0,0,0,1,0,1,1,1,1,COVID-19
+1,0,0,0,0,1,1,0,0,0,0,Infection/Other
+1,0,0,0,0,1,1,0,0,0,1,Food Poisoning
+1,0,0,0,0,1,1,0,0,1,0,Infection/Other
+1,0,0,0,0,1,1,0,0,1,1,Food Poisoning
+1,0,0,0,0,1,1,0,1,0,0,Flu
+1,0,0,0,0,1,1,0,1,0,1,Food Poisoning
+1,0,0,0,0,1,1,0,1,1,0,Infection/Other
+1,0,0,0,0,1,1,0,1,1,1,Food Poisoning
+1,0,0,0,0,1,1,1,0,0,0,Heart Disease
+1,0,0,0,0,1,1,1,0,0,1,Heart Disease
+1,0,0,0,0,1,1,1,0,1,0,COVID-19
+1,0,0,0,0,1,1,1,0,1,1,COVID-19
+1,0,0,0,0,1,1,1,1,0,0,Heart Disease
+1,0,0,0,0,1,1,1,1,0,1,Heart Disease
+1,0,0,0,0,1,1,1,1,1,0,COVID-19
+1,0,0,0,0,1,1,1,1,1,1,COVID-19
+1,0,0,0,1,0,0,0,0,0,0,Infection/Other
+1,0,0,0,1,0,0,0,0,0,1,Food Poisoning
+1,0,0,0,1,0,0,0,0,1,0,Infection/Other
+1,0,0,0,1,0,0,0,0,1,1,Food Poisoning
+1,0,0,0,1,0,0,0,1,0,0,Flu
+1,0,0,0,1,0,0,0,1,0,1,Food Poisoning
+1,0,0,0,1,0,0,0,1,1,0,Muscle Strain
+1,0,0,0,1,0,0,0,1,1,1,Food Poisoning
+1,0,0,0,1,0,0,1,0,0,0,Infection/Other
+1,0,0,0,1,0,0,1,0,0,1,Food Poisoning
+1,0,0,0,1,0,0,1,0,1,0,COVID-19
+1,0,0,0,1,0,0,1,0,1,1,COVID-19
+1,0,0,0,1,0,0,1,1,0,0,Flu
+1,0,0,0,1,0,0,1,1,0,1,Food Poisoning
+1,0,0,0,1,0,0,1,1,1,0,COVID-19
+1,0,0,0,1,0,0,1,1,1,1,COVID-19
+1,0,0,0,1,0,1,0,0,0,0,Infection/Other
+1,0,0,0,1,0,1,0,0,0,1,Food Poisoning
+1,0,0,0,1,0,1,0,0,1,0,Infection/Other
+1,0,0,0,1,0,1,0,0,1,1,Food Poisoning
+1,0,0,0,1,0,1,0,1,0,0,Flu
+1,0,0,0,1,0,1,0,1,0,1,Food Poisoning
+1,0,0,0,1,0,1,0,1,1,0,Infection/Other
+1,0,0,0,1,0,1,0,1,1,1,Food Poisoning
+1,0,0,0,1,0,1,1,0,0,0,Heart Disease
+1,0,0,0,1,0,1,1,0,0,1,Heart Disease
+1,0,0,0,1,0,1,1,0,1,0,COVID-19
+1,0,0,0,1,0,1,1,0,1,1,COVID-19
+1,0,0,0,1,0,1,1,1,0,0,Heart Disease
+1,0,0,0,1,0,1,1,1,0,1,Heart Disease
+1,0,0,0,1,0,1,1,1,1,0,COVID-19
+1,0,0,0,1,0,1,1,1,1,1,COVID-19
+1,0,0,0,1,1,0,0,0,0,0,Infection/Other
+1,0,0,0,1,1,0,0,0,0,1,Food Poisoning
+1,0,0,0,1,1,0,0,0,1,0,Infection/Other
+1,0,0,0,1,1,0,0,0,1,1,Food Poisoning
+1,0,0,0,1,1,0,0,1,0,0,Flu
+1,0,0,0,1,1,0,0,1,0,1,Food Poisoning
+1,0,0,0,1,1,0,0,1,1,0,Muscle Strain
+1,0,0,0,1,1,0,0,1,1,1,Food Poisoning
+1,0,0,0,1,1,0,1,0,0,0,Infection/Other
+1,0,0,0,1,1,0,1,0,0,1,Food Poisoning
+1,0,0,0,1,1,0,1,0,1,0,COVID-19
+1,0,0,0,1,1,0,1,0,1,1,COVID-19
+1,0,0,0,1,1,0,1,1,0,0,Flu
+1,0,0,0,1,1,0,1,1,0,1,Food Poisoning
+1,0,0,0,1,1,0,1,1,1,0,COVID-19
+1,0,0,0,1,1,0,1,1,1,1,COVID-19
+1,0,0,0,1,1,1,0,0,0,0,Infection/Other
+1,0,0,0,1,1,1,0,0,0,1,Food Poisoning
+1,0,0,0,1,1,1,0,0,1,0,Infection/Other
+1,0,0,0,1,1,1,0,0,1,1,Food Poisoning
+1,0,0,0,1,1,1,0,1,0,0,Flu
+1,0,0,0,1,1,1,0,1,0,1,Food Poisoning
+1,0,0,0,1,1,1,0,1,1,0,Infection/Other
+1,0,0,0,1,1,1,0,1,1,1,Food Poisoning
+1,0,0,0,1,1,1,1,0,0,0,Heart Disease
+1,0,0,0,1,1,1,1,0,0,1,Heart Disease
+1,0,0,0,1,1,1,1,0,1,0,COVID-19
+1,0,0,0,1,1,1,1,0,1,1,COVID-19
+1,0,0,0,1,1,1,1,1,0,0,Heart Disease
+1,0,0,0,1,1,1,1,1,0,1,Heart Disease
+1,0,0,0,1,1,1,1,1,1,0,COVID-19
+1,0,0,0,1,1,1,1,1,1,1,COVID-19
+1,0,0,1,0,0,0,0,0,0,0,Infection/Other
+1,0,0,1,0,0,0,0,0,0,1,Food Poisoning
+1,0,0,1,0,0,0,0,0,1,0,Infection/Other
+1,0,0,1,0,0,0,0,0,1,1,Food Poisoning
+1,0,0,1,0,0,0,0,1,0,0,Flu
+1,0,0,1,0,0,0,0,1,0,1,Food Poisoning
+1,0,0,1,0,0,0,0,1,1,0,Muscle Strain
+1,0,0,1,0,0,0,0,1,1,1,Food Poisoning
+1,0,0,1,0,0,0,1,0,0,0,Infection/Other
+1,0,0,1,0,0,0,1,0,0,1,Food Poisoning
+1,0,0,1,0,0,0,1,0,1,0,COVID-19
+1,0,0,1,0,0,0,1,0,1,1,COVID-19
+1,0,0,1,0,0,0,1,1,0,0,Flu
+1,0,0,1,0,0,0,1,1,0,1,Food Poisoning
+1,0,0,1,0,0,0,1,1,1,0,COVID-19
+1,0,0,1,0,0,0,1,1,1,1,COVID-19
+1,0,0,1,0,0,1,0,0,0,0,Infection/Other
+1,0,0,1,0,0,1,0,0,0,1,Food Poisoning
+1,0,0,1,0,0,1,0,0,1,0,Infection/Other
+1,0,0,1,0,0,1,0,0,1,1,Food Poisoning
+1,0,0,1,0,0,1,0,1,0,0,Flu
+1,0,0,1,0,0,1,0,1,0,1,Food Poisoning
+1,0,0,1,0,0,1,0,1,1,0,Infection/Other
+1,0,0,1,0,0,1,0,1,1,1,Food Poisoning
+1,0,0,1,0,0,1,1,0,0,0,Heart Disease
+1,0,0,1,0,0,1,1,0,0,1,Heart Disease
+1,0,0,1,0,0,1,1,0,1,0,COVID-19
+1,0,0,1,0,0,1,1,0,1,1,COVID-19
+1,0,0,1,0,0,1,1,1,0,0,Heart Disease
+1,0,0,1,0,0,1,1,1,0,1,Heart Disease
+1,0,0,1,0,0,1,1,1,1,0,COVID-19
+1,0,0,1,0,0,1,1,1,1,1,COVID-19
+1,0,0,1,0,1,0,0,0,0,0,Infection/Other
+1,0,0,1,0,1,0,0,0,0,1,Food Poisoning
+1,0,0,1,0,1,0,0,0,1,0,Infection/Other
+1,0,0,1,0,1,0,0,0,1,1,Food Poisoning
+1,0,0,1,0,1,0,0,1,0,0,Flu
+1,0,0,1,0,1,0,0,1,0,1,Food Poisoning
+1,0,0,1,0,1,0,0,1,1,0,Muscle Strain
+1,0,0,1,0,1,0,0,1,1,1,Food Poisoning
+1,0,0,1,0,1,0,1,0,0,0,Infection/Other
+1,0,0,1,0,1,0,1,0,0,1,Food Poisoning
+1,0,0,1,0,1,0,1,0,1,0,COVID-19
+1,0,0,1,0,1,0,1,0,1,1,COVID-19
+1,0,0,1,0,1,0,1,1,0,0,Flu
+1,0,0,1,0,1,0,1,1,0,1,Food Poisoning
+1,0,0,1,0,1,0,1,1,1,0,COVID-19
+1,0,0,1,0,1,0,1,1,1,1,COVID-19
+1,0,0,1,0,1,1,0,0,0,0,Infection/Other
+1,0,0,1,0,1,1,0,0,0,1,Food Poisoning
+1,0,0,1,0,1,1,0,0,1,0,Infection/Other
+1,0,0,1,0,1,1,0,0,1,1,Food Poisoning
+1,0,0,1,0,1,1,0,1,0,0,Flu
+1,0,0,1,0,1,1,0,1,0,1,Food Poisoning
+1,0,0,1,0,1,1,0,1,1,0,Infection/Other
+1,0,0,1,0,1,1,0,1,1,1,Food Poisoning
+1,0,0,1,0,1,1,1,0,0,0,Heart Disease
+1,0,0,1,0,1,1,1,0,0,1,Heart Disease
+1,0,0,1,0,1,1,1,0,1,0,COVID-19
+1,0,0,1,0,1,1,1,0,1,1,COVID-19
+1,0,0,1,0,1,1,1,1,0,0,Heart Disease
+1,0,0,1,0,1,1,1,1,0,1,Heart Disease
+1,0,0,1,0,1,1,1,1,1,0,COVID-19
+1,0,0,1,0,1,1,1,1,1,1,COVID-19
+1,0,0,1,1,0,0,0,0,0,0,Infection/Other
+1,0,0,1,1,0,0,0,0,0,1,Food Poisoning
+1,0,0,1,1,0,0,0,0,1,0,Infection/Other
+1,0,0,1,1,0,0,0,0,1,1,Food Poisoning
+1,0,0,1,1,0,0,0,1,0,0,Flu
+1,0,0,1,1,0,0,0,1,0,1,Food Poisoning
+1,0,0,1,1,0,0,0,1,1,0,Muscle Strain
+1,0,0,1,1,0,0,0,1,1,1,Food Poisoning
+1,0,0,1,1,0,0,1,0,0,0,Infection/Other
+1,0,0,1,1,0,0,1,0,0,1,Food Poisoning
+1,0,0,1,1,0,0,1,0,1,0,COVID-19
+1,0,0,1,1,0,0,1,0,1,1,COVID-19
+1,0,0,1,1,0,0,1,1,0,0,Flu
+1,0,0,1,1,0,0,1,1,0,1,Food Poisoning
+1,0,0,1,1,0,0,1,1,1,0,COVID-19
+1,0,0,1,1,0,0,1,1,1,1,COVID-19
+1,0,0,1,1,0,1,0,0,0,0,Infection/Other
+1,0,0,1,1,0,1,0,0,0,1,Food Poisoning
+1,0,0,1,1,0,1,0,0,1,0,Infection/Other
+1,0,0,1,1,0,1,0,0,1,1,Food Poisoning
+1,0,0,1,1,0,1,0,1,0,0,Flu
+1,0,0,1,1,0,1,0,1,0,1,Food Poisoning
+1,0,0,1,1,0,1,0,1,1,0,Infection/Other
+1,0,0,1,1,0,1,0,1,1,1,Food Poisoning
+1,0,0,1,1,0,1,1,0,0,0,Heart Disease
+1,0,0,1,1,0,1,1,0,0,1,Heart Disease
+1,0,0,1,1,0,1,1,0,1,0,COVID-19
+1,0,0,1,1,0,1,1,0,1,1,COVID-19
+1,0,0,1,1,0,1,1,1,0,0,Heart Disease
+1,0,0,1,1,0,1,1,1,0,1,Heart Disease
+1,0,0,1,1,0,1,1,1,1,0,COVID-19
+1,0,0,1,1,0,1,1,1,1,1,COVID-19
+1,0,0,1,1,1,0,0,0,0,0,Infection/Other
+1,0,0,1,1,1,0,0,0,0,1,Food Poisoning
+1,0,0,1,1,1,0,0,0,1,0,Infection/Other
+1,0,0,1,1,1,0,0,0,1,1,Food Poisoning
+1,0,0,1,1,1,0,0,1,0,0,Flu
+1,0,0,1,1,1,0,0,1,0,1,Food Poisoning
+1,0,0,1,1,1,0,0,1,1,0,Muscle Strain
+1,0,0,1,1,1,0,0,1,1,1,Food Poisoning
+1,0,0,1,1,1,0,1,0,0,0,Infection/Other
+1,0,0,1,1,1,0,1,0,0,1,Food Poisoning
+1,0,0,1,1,1,0,1,0,1,0,COVID-19
+1,0,0,1,1,1,0,1,0,1,1,COVID-19
+1,0,0,1,1,1,0,1,1,0,0,Flu
+1,0,0,1,1,1,0,1,1,0,1,Food Poisoning
+1,0,0,1,1,1,0,1,1,1,0,COVID-19
+1,0,0,1,1,1,0,1,1,1,1,COVID-19
+1,0,0,1,1,1,1,0,0,0,0,Infection/Other
+1,0,0,1,1,1,1,0,0,0,1,Food Poisoning
+1,0,0,1,1,1,1,0,0,1,0,Infection/Other
+1,0,0,1,1,1,1,0,0,1,1,Food Poisoning
+1,0,0,1,1,1,1,0,1,0,0,Flu
+1,0,0,1,1,1,1,0,1,0,1,Food Poisoning
+1,0,0,1,1,1,1,0,1,1,0,Infection/Other
+1,0,0,1,1,1,1,0,1,1,1,Food Poisoning
+1,0,0,1,1,1,1,1,0,0,0,Heart Disease
+1,0,0,1,1,1,1,1,0,0,1,Heart Disease
+1,0,0,1,1,1,1,1,0,1,0,COVID-19
+1,0,0,1,1,1,1,1,0,1,1,COVID-19
+1,0,0,1,1,1,1,1,1,0,0,Heart Disease
+1,0,0,1,1,1,1,1,1,0,1,Heart Disease
+1,0,0,1,1,1,1,1,1,1,0,COVID-19
+1,0,0,1,1,1,1,1,1,1,1,COVID-19
+1,0,1,0,0,0,0,0,0,0,0,Flu
+1,0,1,0,0,0,0,0,0,0,1,Food Poisoning
+1,0,1,0,0,0,0,0,0,1,0,Infection/Other
+1,0,1,0,0,0,0,0,0,1,1,Food Poisoning
+1,0,1,0,0,0,0,0,1,0,0,Flu
+1,0,1,0,0,0,0,0,1,0,1,Food Poisoning
+1,0,1,0,0,0,0,0,1,1,0,Muscle Strain
+1,0,1,0,0,0,0,0,1,1,1,Food Poisoning
+1,0,1,0,0,0,0,1,0,0,0,Flu
+1,0,1,0,0,0,0,1,0,0,1,Food Poisoning
+1,0,1,0,0,0,0,1,0,1,0,COVID-19
+1,0,1,0,0,0,0,1,0,1,1,COVID-19
+1,0,1,0,0,0,0,1,1,0,0,Flu
+1,0,1,0,0,0,0,1,1,0,1,Food Poisoning
+1,0,1,0,0,0,0,1,1,1,0,COVID-19
+1,0,1,0,0,0,0,1,1,1,1,COVID-19
+1,0,1,0,0,0,1,0,0,0,0,Flu
+1,0,1,0,0,0,1,0,0,0,1,Food Poisoning
+1,0,1,0,0,0,1,0,0,1,0,Infection/Other
+1,0,1,0,0,0,1,0,0,1,1,Food Poisoning
+1,0,1,0,0,0,1,0,1,0,0,Flu
+1,0,1,0,0,0,1,0,1,0,1,Food Poisoning
+1,0,1,0,0,0,1,0,1,1,0,Infection/Other
+1,0,1,0,0,0,1,0,1,1,1,Food Poisoning
+1,0,1,0,0,0,1,1,0,0,0,Heart Disease
+1,0,1,0,0,0,1,1,0,0,1,Heart Disease
+1,0,1,0,0,0,1,1,0,1,0,COVID-19
+1,0,1,0,0,0,1,1,0,1,1,COVID-19
+1,0,1,0,0,0,1,1,1,0,0,Heart Disease
+1,0,1,0,0,0,1,1,1,0,1,Heart Disease
+1,0,1,0,0,0,1,1,1,1,0,COVID-19
+1,0,1,0,0,0,1,1,1,1,1,COVID-19
+1,0,1,0,0,1,0,0,0,0,0,Flu
+1,0,1,0,0,1,0,0,0,0,1,Food Poisoning
+1,0,1,0,0,1,0,0,0,1,0,Infection/Other
+1,0,1,0,0,1,0,0,0,1,1,Food Poisoning
+1,0,1,0,0,1,0,0,1,0,0,Flu
+1,0,1,0,0,1,0,0,1,0,1,Food Poisoning
+1,0,1,0,0,1,0,0,1,1,0,Muscle Strain
+1,0,1,0,0,1,0,0,1,1,1,Food Poisoning
+1,0,1,0,0,1,0,1,0,0,0,Flu
+1,0,1,0,0,1,0,1,0,0,1,Food Poisoning
+1,0,1,0,0,1,0,1,0,1,0,COVID-19
+1,0,1,0,0,1,0,1,0,1,1,COVID-19
+1,0,1,0,0,1,0,1,1,0,0,Flu
+1,0,1,0,0,1,0,1,1,0,1,Food Poisoning
+1,0,1,0,0,1,0,1,1,1,0,COVID-19
+1,0,1,0,0,1,0,1,1,1,1,COVID-19
+1,0,1,0,0,1,1,0,0,0,0,Flu
+1,0,1,0,0,1,1,0,0,0,1,Food Poisoning
+1,0,1,0,0,1,1,0,0,1,0,Infection/Other
+1,0,1,0,0,1,1,0,0,1,1,Food Poisoning
+1,0,1,0,0,1,1,0,1,0,0,Flu
+1,0,1,0,0,1,1,0,1,0,1,Food Poisoning
+1,0,1,0,0,1,1,0,1,1,0,Infection/Other
+1,0,1,0,0,1,1,0,1,1,1,Food Poisoning
+1,0,1,0,0,1,1,1,0,0,0,Heart Disease
+1,0,1,0,0,1,1,1,0,0,1,Heart Disease
+1,0,1,0,0,1,1,1,0,1,0,COVID-19
+1,0,1,0,0,1,1,1,0,1,1,COVID-19
+1,0,1,0,0,1,1,1,1,0,0,Heart Disease
+1,0,1,0,0,1,1,1,1,0,1,Heart Disease
+1,0,1,0,0,1,1,1,1,1,0,COVID-19
+1,0,1,0,0,1,1,1,1,1,1,COVID-19
+1,0,1,0,1,0,0,0,0,0,0,Flu
+1,0,1,0,1,0,0,0,0,0,1,Food Poisoning
+1,0,1,0,1,0,0,0,0,1,0,Infection/Other
+1,0,1,0,1,0,0,0,0,1,1,Food Poisoning
+1,0,1,0,1,0,0,0,1,0,0,Flu
+1,0,1,0,1,0,0,0,1,0,1,Food Poisoning
+1,0,1,0,1,0,0,0,1,1,0,Muscle Strain
+1,0,1,0,1,0,0,0,1,1,1,Food Poisoning
+1,0,1,0,1,0,0,1,0,0,0,Flu
+1,0,1,0,1,0,0,1,0,0,1,Food Poisoning
+1,0,1,0,1,0,0,1,0,1,0,COVID-19
+1,0,1,0,1,0,0,1,0,1,1,COVID-19
+1,0,1,0,1,0,0,1,1,0,0,Flu
+1,0,1,0,1,0,0,1,1,0,1,Food Poisoning
+1,0,1,0,1,0,0,1,1,1,0,COVID-19
+1,0,1,0,1,0,0,1,1,1,1,COVID-19
+1,0,1,0,1,0,1,0,0,0,0,Flu
+1,0,1,0,1,0,1,0,0,0,1,Food Poisoning
+1,0,1,0,1,0,1,0,0,1,0,Infection/Other
+1,0,1,0,1,0,1,0,0,1,1,Food Poisoning
+1,0,1,0,1,0,1,0,1,0,0,Flu
+1,0,1,0,1,0,1,0,1,0,1,Food Poisoning
+1,0,1,0,1,0,1,0,1,1,0,Infection/Other
+1,0,1,0,1,0,1,0,1,1,1,Food Poisoning
+1,0,1,0,1,0,1,1,0,0,0,Heart Disease
+1,0,1,0,1,0,1,1,0,0,1,Heart Disease
+1,0,1,0,1,0,1,1,0,1,0,COVID-19
+1,0,1,0,1,0,1,1,0,1,1,COVID-19
+1,0,1,0,1,0,1,1,1,0,0,Heart Disease
+1,0,1,0,1,0,1,1,1,0,1,Heart Disease
+1,0,1,0,1,0,1,1,1,1,0,COVID-19
+1,0,1,0,1,0,1,1,1,1,1,COVID-19
+1,0,1,0,1,1,0,0,0,0,0,Flu
+1,0,1,0,1,1,0,0,0,0,1,Food Poisoning
+1,0,1,0,1,1,0,0,0,1,0,Infection/Other
+1,0,1,0,1,1,0,0,0,1,1,Food Poisoning
+1,0,1,0,1,1,0,0,1,0,0,Flu
+1,0,1,0,1,1,0,0,1,0,1,Food Poisoning
+1,0,1,0,1,1,0,0,1,1,0,Muscle Strain
+1,0,1,0,1,1,0,0,1,1,1,Food Poisoning
+1,0,1,0,1,1,0,1,0,0,0,Flu
+1,0,1,0,1,1,0,1,0,0,1,Food Poisoning
+1,0,1,0,1,1,0,1,0,1,0,COVID-19
+1,0,1,0,1,1,0,1,0,1,1,COVID-19
+1,0,1,0,1,1,0,1,1,0,0,Flu
+1,0,1,0,1,1,0,1,1,0,1,Food Poisoning
+1,0,1,0,1,1,0,1,1,1,0,COVID-19
+1,0,1,0,1,1,0,1,1,1,1,COVID-19
+1,0,1,0,1,1,1,0,0,0,0,Flu
+1,0,1,0,1,1,1,0,0,0,1,Food Poisoning
+1,0,1,0,1,1,1,0,0,1,0,Infection/Other
+1,0,1,0,1,1,1,0,0,1,1,Food Poisoning
+1,0,1,0,1,1,1,0,1,0,0,Flu
+1,0,1,0,1,1,1,0,1,0,1,Food Poisoning
+1,0,1,0,1,1,1,0,1,1,0,Infection/Other
+1,0,1,0,1,1,1,0,1,1,1,Food Poisoning
+1,0,1,0,1,1,1,1,0,0,0,Heart Disease
+1,0,1,0,1,1,1,1,0,0,1,Heart Disease
+1,0,1,0,1,1,1,1,0,1,0,COVID-19
+1,0,1,0,1,1,1,1,0,1,1,COVID-19
+1,0,1,0,1,1,1,1,1,0,0,Heart Disease
+1,0,1,0,1,1,1,1,1,0,1,Heart Disease
+1,0,1,0,1,1,1,1,1,1,0,COVID-19
+1,0,1,0,1,1,1,1,1,1,1,COVID-19
+1,0,1,1,0,0,0,0,0,0,0,Flu
+1,0,1,1,0,0,0,0,0,0,1,Food Poisoning
+1,0,1,1,0,0,0,0,0,1,0,Infection/Other
+1,0,1,1,0,0,0,0,0,1,1,Food Poisoning
+1,0,1,1,0,0,0,0,1,0,0,Flu
+1,0,1,1,0,0,0,0,1,0,1,Food Poisoning
+1,0,1,1,0,0,0,0,1,1,0,Muscle Strain
+1,0,1,1,0,0,0,0,1,1,1,Food Poisoning
+1,0,1,1,0,0,0,1,0,0,0,Flu
+1,0,1,1,0,0,0,1,0,0,1,Food Poisoning
+1,0,1,1,0,0,0,1,0,1,0,COVID-19
+1,0,1,1,0,0,0,1,0,1,1,COVID-19
+1,0,1,1,0,0,0,1,1,0,0,Flu
+1,0,1,1,0,0,0,1,1,0,1,Food Poisoning
+1,0,1,1,0,0,0,1,1,1,0,COVID-19
+1,0,1,1,0,0,0,1,1,1,1,COVID-19
+1,0,1,1,0,0,1,0,0,0,0,Flu
+1,0,1,1,0,0,1,0,0,0,1,Food Poisoning
+1,0,1,1,0,0,1,0,0,1,0,Infection/Other
+1,0,1,1,0,0,1,0,0,1,1,Food Poisoning
+1,0,1,1,0,0,1,0,1,0,0,Flu
+1,0,1,1,0,0,1,0,1,0,1,Food Poisoning
+1,0,1,1,0,0,1,0,1,1,0,Infection/Other
+1,0,1,1,0,0,1,0,1,1,1,Food Poisoning
+1,0,1,1,0,0,1,1,0,0,0,Heart Disease
+1,0,1,1,0,0,1,1,0,0,1,Heart Disease
+1,0,1,1,0,0,1,1,0,1,0,COVID-19
+1,0,1,1,0,0,1,1,0,1,1,COVID-19
+1,0,1,1,0,0,1,1,1,0,0,Heart Disease
+1,0,1,1,0,0,1,1,1,0,1,Heart Disease
+1,0,1,1,0,0,1,1,1,1,0,COVID-19
+1,0,1,1,0,0,1,1,1,1,1,COVID-19
+1,0,1,1,0,1,0,0,0,0,0,Flu
+1,0,1,1,0,1,0,0,0,0,1,Food Poisoning
+1,0,1,1,0,1,0,0,0,1,0,Infection/Other
+1,0,1,1,0,1,0,0,0,1,1,Food Poisoning
+1,0,1,1,0,1,0,0,1,0,0,Flu
+1,0,1,1,0,1,0,0,1,0,1,Food Poisoning
+1,0,1,1,0,1,0,0,1,1,0,Muscle Strain
+1,0,1,1,0,1,0,0,1,1,1,Food Poisoning
+1,0,1,1,0,1,0,1,0,0,0,Flu
+1,0,1,1,0,1,0,1,0,0,1,Food Poisoning
+1,0,1,1,0,1,0,1,0,1,0,COVID-19
+1,0,1,1,0,1,0,1,0,1,1,COVID-19
+1,0,1,1,0,1,0,1,1,0,0,Flu
+1,0,1,1,0,1,0,1,1,0,1,Food Poisoning
+1,0,1,1,0,1,0,1,1,1,0,COVID-19
+1,0,1,1,0,1,0,1,1,1,1,COVID-19
+1,0,1,1,0,1,1,0,0,0,0,Flu
+1,0,1,1,0,1,1,0,0,0,1,Food Poisoning
+1,0,1,1,0,1,1,0,0,1,0,Infection/Other
+1,0,1,1,0,1,1,0,0,1,1,Food Poisoning
+1,0,1,1,0,1,1,0,1,0,0,Flu
+1,0,1,1,0,1,1,0,1,0,1,Food Poisoning
+1,0,1,1,0,1,1,0,1,1,0,Infection/Other
+1,0,1,1,0,1,1,0,1,1,1,Food Poisoning
+1,0,1,1,0,1,1,1,0,0,0,Heart Disease
+1,0,1,1,0,1,1,1,0,0,1,Heart Disease
+1,0,1,1,0,1,1,1,0,1,0,COVID-19
+1,0,1,1,0,1,1,1,0,1,1,COVID-19
+1,0,1,1,0,1,1,1,1,0,0,Heart Disease
+1,0,1,1,0,1,1,1,1,0,1,Heart Disease
+1,0,1,1,0,1,1,1,1,1,0,COVID-19
+1,0,1,1,0,1,1,1,1,1,1,COVID-19
+1,0,1,1,1,0,0,0,0,0,0,Flu
+1,0,1,1,1,0,0,0,0,0,1,Food Poisoning
+1,0,1,1,1,0,0,0,0,1,0,Infection/Other
+1,0,1,1,1,0,0,0,0,1,1,Food Poisoning
+1,0,1,1,1,0,0,0,1,0,0,Flu
+1,0,1,1,1,0,0,0,1,0,1,Food Poisoning
+1,0,1,1,1,0,0,0,1,1,0,Muscle Strain
+1,0,1,1,1,0,0,0,1,1,1,Food Poisoning
+1,0,1,1,1,0,0,1,0,0,0,Flu
+1,0,1,1,1,0,0,1,0,0,1,Food Poisoning
+1,0,1,1,1,0,0,1,0,1,0,COVID-19
+1,0,1,1,1,0,0,1,0,1,1,COVID-19
+1,0,1,1,1,0,0,1,1,0,0,Flu
+1,0,1,1,1,0,0,1,1,0,1,Food Poisoning
+1,0,1,1,1,0,0,1,1,1,0,COVID-19
+1,0,1,1,1,0,0,1,1,1,1,COVID-19
+1,0,1,1,1,0,1,0,0,0,0,Flu
+1,0,1,1,1,0,1,0,0,0,1,Food Poisoning
+1,0,1,1,1,0,1,0,0,1,0,Infection/Other
+1,0,1,1,1,0,1,0,0,1,1,Food Poisoning
+1,0,1,1,1,0,1,0,1,0,0,Flu
+1,0,1,1,1,0,1,0,1,0,1,Food Poisoning
+1,0,1,1,1,0,1,0,1,1,0,Infection/Other
+1,0,1,1,1,0,1,0,1,1,1,Food Poisoning
+1,0,1,1,1,0,1,1,0,0,0,Heart Disease
+1,0,1,1,1,0,1,1,0,0,1,Heart Disease
+1,0,1,1,1,0,1,1,0,1,0,COVID-19
+1,0,1,1,1,0,1,1,0,1,1,COVID-19
+1,0,1,1,1,0,1,1,1,0,0,Heart Disease
+1,0,1,1,1,0,1,1,1,0,1,Heart Disease
+1,0,1,1,1,0,1,1,1,1,0,COVID-19
+1,0,1,1,1,0,1,1,1,1,1,COVID-19
+1,0,1,1,1,1,0,0,0,0,0,Flu
+1,0,1,1,1,1,0,0,0,0,1,Food Poisoning
+1,0,1,1,1,1,0,0,0,1,0,Infection/Other
+1,0,1,1,1,1,0,0,0,1,1,Food Poisoning
+1,0,1,1,1,1,0,0,1,0,0,Flu
+1,0,1,1,1,1,0,0,1,0,1,Food Poisoning
+1,0,1,1,1,1,0,0,1,1,0,Muscle Strain
+1,0,1,1,1,1,0,0,1,1,1,Food Poisoning
+1,0,1,1,1,1,0,1,0,0,0,Flu
+1,0,1,1,1,1,0,1,0,0,1,Food Poisoning
+1,0,1,1,1,1,0,1,0,1,0,COVID-19
+1,0,1,1,1,1,0,1,0,1,1,COVID-19
+1,0,1,1,1,1,0,1,1,0,0,Flu
+1,0,1,1,1,1,0,1,1,0,1,Food Poisoning
+1,0,1,1,1,1,0,1,1,1,0,COVID-19
+1,0,1,1,1,1,0,1,1,1,1,COVID-19
+1,0,1,1,1,1,1,0,0,0,0,Flu
+1,0,1,1,1,1,1,0,0,0,1,Food Poisoning
+1,0,1,1,1,1,1,0,0,1,0,Infection/Other
+1,0,1,1,1,1,1,0,0,1,1,Food Poisoning
+1,0,1,1,1,1,1,0,1,0,0,Flu
+1,0,1,1,1,1,1,0,1,0,1,Food Poisoning
+1,0,1,1,1,1,1,0,1,1,0,Infection/Other
+1,0,1,1,1,1,1,0,1,1,1,Food Poisoning
+1,0,1,1,1,1,1,1,0,0,0,Heart Disease
+1,0,1,1,1,1,1,1,0,0,1,Heart Disease
+1,0,1,1,1,1,1,1,0,1,0,COVID-19
+1,0,1,1,1,1,1,1,0,1,1,COVID-19
+1,0,1,1,1,1,1,1,1,0,0,Heart Disease
+1,0,1,1,1,1,1,1,1,0,1,Heart Disease
+1,0,1,1,1,1,1,1,1,1,0,COVID-19
+1,0,1,1,1,1,1,1,1,1,1,COVID-19
+1,1,0,0,0,0,0,0,0,0,0,Flu
+1,1,0,0,0,0,0,0,0,0,1,Food Poisoning
+1,1,0,0,0,0,0,0,0,1,0,COVID-19
+1,1,0,0,0,0,0,0,0,1,1,COVID-19
+1,1,0,0,0,0,0,0,1,0,0,Flu
+1,1,0,0,0,0,0,0,1,0,1,Food Poisoning
+1,1,0,0,0,0,0,0,1,1,0,COVID-19
+1,1,0,0,0,0,0,0,1,1,1,COVID-19
+1,1,0,0,0,0,0,1,0,0,0,Asthma
+1,1,0,0,0,0,0,1,0,0,1,Asthma
+1,1,0,0,0,0,0,1,0,1,0,COVID-19
+1,1,0,0,0,0,0,1,0,1,1,COVID-19
+1,1,0,0,0,0,0,1,1,0,0,Asthma
+1,1,0,0,0,0,0,1,1,0,1,Asthma
+1,1,0,0,0,0,0,1,1,1,0,COVID-19
+1,1,0,0,0,0,0,1,1,1,1,COVID-19
+1,1,0,0,0,0,1,0,0,0,0,Flu
+1,1,0,0,0,0,1,0,0,0,1,Food Poisoning
+1,1,0,0,0,0,1,0,0,1,0,COVID-19
+1,1,0,0,0,0,1,0,0,1,1,COVID-19
+1,1,0,0,0,0,1,0,1,0,0,Flu
+1,1,0,0,0,0,1,0,1,0,1,Food Poisoning
+1,1,0,0,0,0,1,0,1,1,0,COVID-19
+1,1,0,0,0,0,1,0,1,1,1,COVID-19
+1,1,0,0,0,0,1,1,0,0,0,Heart Disease
+1,1,0,0,0,0,1,1,0,0,1,Heart Disease
+1,1,0,0,0,0,1,1,0,1,0,COVID-19
+1,1,0,0,0,0,1,1,0,1,1,COVID-19
+1,1,0,0,0,0,1,1,1,0,0,Heart Disease
+1,1,0,0,0,0,1,1,1,0,1,Heart Disease
+1,1,0,0,0,0,1,1,1,1,0,COVID-19
+1,1,0,0,0,0,1,1,1,1,1,COVID-19
+1,1,0,0,0,1,0,0,0,0,0,Flu
+1,1,0,0,0,1,0,0,0,0,1,Food Poisoning
+1,1,0,0,0,1,0,0,0,1,0,COVID-19
+1,1,0,0,0,1,0,0,0,1,1,COVID-19
+1,1,0,0,0,1,0,0,1,0,0,Flu
+1,1,0,0,0,1,0,0,1,0,1,Food Poisoning
+1,1,0,0,0,1,0,0,1,1,0,COVID-19
+1,1,0,0,0,1,0,0,1,1,1,COVID-19
+1,1,0,0,0,1,0,1,0,0,0,Asthma
+1,1,0,0,0,1,0,1,0,0,1,Asthma
+1,1,0,0,0,1,0,1,0,1,0,COVID-19
+1,1,0,0,0,1,0,1,0,1,1,COVID-19
+1,1,0,0,0,1,0,1,1,0,0,Asthma
+1,1,0,0,0,1,0,1,1,0,1,Asthma
+1,1,0,0,0,1,0,1,1,1,0,COVID-19
+1,1,0,0,0,1,0,1,1,1,1,COVID-19
+1,1,0,0,0,1,1,0,0,0,0,Flu
+1,1,0,0,0,1,1,0,0,0,1,Food Poisoning
+1,1,0,0,0,1,1,0,0,1,0,COVID-19
+1,1,0,0,0,1,1,0,0,1,1,COVID-19
+1,1,0,0,0,1,1,0,1,0,0,Flu
+1,1,0,0,0,1,1,0,1,0,1,Food Poisoning
+1,1,0,0,0,1,1,0,1,1,0,COVID-19
+1,1,0,0,0,1,1,0,1,1,1,COVID-19
+1,1,0,0,0,1,1,1,0,0,0,Heart Disease
+1,1,0,0,0,1,1,1,0,0,1,Heart Disease
+1,1,0,0,0,1,1,1,0,1,0,COVID-19
+1,1,0,0,0,1,1,1,0,1,1,COVID-19
+1,1,0,0,0,1,1,1,1,0,0,Heart Disease
+1,1,0,0,0,1,1,1,1,0,1,Heart Disease
+1,1,0,0,0,1,1,1,1,1,0,COVID-19
+1,1,0,0,0,1,1,1,1,1,1,COVID-19
+1,1,0,0,1,0,0,0,0,0,0,Flu
+1,1,0,0,1,0,0,0,0,0,1,Food Poisoning
+1,1,0,0,1,0,0,0,0,1,0,COVID-19
+1,1,0,0,1,0,0,0,0,1,1,COVID-19
+1,1,0,0,1,0,0,0,1,0,0,Flu
+1,1,0,0,1,0,0,0,1,0,1,Food Poisoning
+1,1,0,0,1,0,0,0,1,1,0,COVID-19
+1,1,0,0,1,0,0,0,1,1,1,COVID-19
+1,1,0,0,1,0,0,1,0,0,0,Asthma
+1,1,0,0,1,0,0,1,0,0,1,Asthma
+1,1,0,0,1,0,0,1,0,1,0,COVID-19
+1,1,0,0,1,0,0,1,0,1,1,COVID-19
+1,1,0,0,1,0,0,1,1,0,0,Asthma
+1,1,0,0,1,0,0,1,1,0,1,Asthma
+1,1,0,0,1,0,0,1,1,1,0,COVID-19
+1,1,0,0,1,0,0,1,1,1,1,COVID-19
+1,1,0,0,1,0,1,0,0,0,0,Flu
+1,1,0,0,1,0,1,0,0,0,1,Food Poisoning
+1,1,0,0,1,0,1,0,0,1,0,COVID-19
+1,1,0,0,1,0,1,0,0,1,1,COVID-19
+1,1,0,0,1,0,1,0,1,0,0,Flu
+1,1,0,0,1,0,1,0,1,0,1,Food Poisoning
+1,1,0,0,1,0,1,0,1,1,0,COVID-19
+1,1,0,0,1,0,1,0,1,1,1,COVID-19
+1,1,0,0,1,0,1,1,0,0,0,Heart Disease
+1,1,0,0,1,0,1,1,0,0,1,Heart Disease
+1,1,0,0,1,0,1,1,0,1,0,COVID-19
+1,1,0,0,1,0,1,1,0,1,1,COVID-19
+1,1,0,0,1,0,1,1,1,0,0,Heart Disease
+1,1,0,0,1,0,1,1,1,0,1,Heart Disease
+1,1,0,0,1,0,1,1,1,1,0,COVID-19
+1,1,0,0,1,0,1,1,1,1,1,COVID-19
+1,1,0,0,1,1,0,0,0,0,0,Flu
+1,1,0,0,1,1,0,0,0,0,1,Food Poisoning
+1,1,0,0,1,1,0,0,0,1,0,COVID-19
+1,1,0,0,1,1,0,0,0,1,1,COVID-19
+1,1,0,0,1,1,0,0,1,0,0,Flu
+1,1,0,0,1,1,0,0,1,0,1,Food Poisoning
+1,1,0,0,1,1,0,0,1,1,0,COVID-19
+1,1,0,0,1,1,0,0,1,1,1,COVID-19
+1,1,0,0,1,1,0,1,0,0,0,Asthma
+1,1,0,0,1,1,0,1,0,0,1,Asthma
+1,1,0,0,1,1,0,1,0,1,0,COVID-19
+1,1,0,0,1,1,0,1,0,1,1,COVID-19
+1,1,0,0,1,1,0,1,1,0,0,Asthma
+1,1,0,0,1,1,0,1,1,0,1,Asthma
+1,1,0,0,1,1,0,1,1,1,0,COVID-19
+1,1,0,0,1,1,0,1,1,1,1,COVID-19
+1,1,0,0,1,1,1,0,0,0,0,Flu
+1,1,0,0,1,1,1,0,0,0,1,Food Poisoning
+1,1,0,0,1,1,1,0,0,1,0,COVID-19
+1,1,0,0,1,1,1,0,0,1,1,COVID-19
+1,1,0,0,1,1,1,0,1,0,0,Flu
+1,1,0,0,1,1,1,0,1,0,1,Food Poisoning
+1,1,0,0,1,1,1,0,1,1,0,COVID-19
+1,1,0,0,1,1,1,0,1,1,1,COVID-19
+1,1,0,0,1,1,1,1,0,0,0,Heart Disease
+1,1,0,0,1,1,1,1,0,0,1,Heart Disease
+1,1,0,0,1,1,1,1,0,1,0,COVID-19
+1,1,0,0,1,1,1,1,0,1,1,COVID-19
+1,1,0,0,1,1,1,1,1,0,0,Heart Disease
+1,1,0,0,1,1,1,1,1,0,1,Heart Disease
+1,1,0,0,1,1,1,1,1,1,0,COVID-19
+1,1,0,0,1,1,1,1,1,1,1,COVID-19
+1,1,0,1,0,0,0,0,0,0,0,Flu
+1,1,0,1,0,0,0,0,0,0,1,Food Poisoning
+1,1,0,1,0,0,0,0,0,1,0,COVID-19
+1,1,0,1,0,0,0,0,0,1,1,COVID-19
+1,1,0,1,0,0,0,0,1,0,0,Flu
+1,1,0,1,0,0,0,0,1,0,1,Food Poisoning
+1,1,0,1,0,0,0,0,1,1,0,COVID-19
+1,1,0,1,0,0,0,0,1,1,1,COVID-19
+1,1,0,1,0,0,0,1,0,0,0,Asthma
+1,1,0,1,0,0,0,1,0,0,1,Asthma
+1,1,0,1,0,0,0,1,0,1,0,COVID-19
+1,1,0,1,0,0,0,1,0,1,1,COVID-19
+1,1,0,1,0,0,0,1,1,0,0,Asthma
+1,1,0,1,0,0,0,1,1,0,1,Asthma
+1,1,0,1,0,0,0,1,1,1,0,COVID-19
+1,1,0,1,0,0,0,1,1,1,1,COVID-19
+1,1,0,1,0,0,1,0,0,0,0,Flu
+1,1,0,1,0,0,1,0,0,0,1,Food Poisoning
+1,1,0,1,0,0,1,0,0,1,0,COVID-19
+1,1,0,1,0,0,1,0,0,1,1,COVID-19
+1,1,0,1,0,0,1,0,1,0,0,Flu
+1,1,0,1,0,0,1,0,1,0,1,Food Poisoning
+1,1,0,1,0,0,1,0,1,1,0,COVID-19
+1,1,0,1,0,0,1,0,1,1,1,COVID-19
+1,1,0,1,0,0,1,1,0,0,0,Heart Disease
+1,1,0,1,0,0,1,1,0,0,1,Heart Disease
+1,1,0,1,0,0,1,1,0,1,0,COVID-19
+1,1,0,1,0,0,1,1,0,1,1,COVID-19
+1,1,0,1,0,0,1,1,1,0,0,Heart Disease
+1,1,0,1,0,0,1,1,1,0,1,Heart Disease
+1,1,0,1,0,0,1,1,1,1,0,COVID-19
+1,1,0,1,0,0,1,1,1,1,1,COVID-19
+1,1,0,1,0,1,0,0,0,0,0,Flu
+1,1,0,1,0,1,0,0,0,0,1,Food Poisoning
+1,1,0,1,0,1,0,0,0,1,0,COVID-19
+1,1,0,1,0,1,0,0,0,1,1,COVID-19
+1,1,0,1,0,1,0,0,1,0,0,Flu
+1,1,0,1,0,1,0,0,1,0,1,Food Poisoning
+1,1,0,1,0,1,0,0,1,1,0,COVID-19
+1,1,0,1,0,1,0,0,1,1,1,COVID-19
+1,1,0,1,0,1,0,1,0,0,0,Asthma
+1,1,0,1,0,1,0,1,0,0,1,Asthma
+1,1,0,1,0,1,0,1,0,1,0,COVID-19
+1,1,0,1,0,1,0,1,0,1,1,COVID-19
+1,1,0,1,0,1,0,1,1,0,0,Asthma
+1,1,0,1,0,1,0,1,1,0,1,Asthma
+1,1,0,1,0,1,0,1,1,1,0,COVID-19
+1,1,0,1,0,1,0,1,1,1,1,COVID-19
+1,1,0,1,0,1,1,0,0,0,0,Flu
+1,1,0,1,0,1,1,0,0,0,1,Food Poisoning
+1,1,0,1,0,1,1,0,0,1,0,COVID-19
+1,1,0,1,0,1,1,0,0,1,1,COVID-19
+1,1,0,1,0,1,1,0,1,0,0,Flu
+1,1,0,1,0,1,1,0,1,0,1,Food Poisoning
+1,1,0,1,0,1,1,0,1,1,0,COVID-19
+1,1,0,1,0,1,1,0,1,1,1,COVID-19
+1,1,0,1,0,1,1,1,0,0,0,Heart Disease
+1,1,0,1,0,1,1,1,0,0,1,Heart Disease
+1,1,0,1,0,1,1,1,0,1,0,COVID-19
+1,1,0,1,0,1,1,1,0,1,1,COVID-19
+1,1,0,1,0,1,1,1,1,0,0,Heart Disease
+1,1,0,1,0,1,1,1,1,0,1,Heart Disease
+1,1,0,1,0,1,1,1,1,1,0,COVID-19
+1,1,0,1,0,1,1,1,1,1,1,COVID-19
+1,1,0,1,1,0,0,0,0,0,0,Flu
+1,1,0,1,1,0,0,0,0,0,1,Food Poisoning
+1,1,0,1,1,0,0,0,0,1,0,COVID-19
+1,1,0,1,1,0,0,0,0,1,1,COVID-19
+1,1,0,1,1,0,0,0,1,0,0,Flu
+1,1,0,1,1,0,0,0,1,0,1,Food Poisoning
+1,1,0,1,1,0,0,0,1,1,0,COVID-19
+1,1,0,1,1,0,0,0,1,1,1,COVID-19
+1,1,0,1,1,0,0,1,0,0,0,Asthma
+1,1,0,1,1,0,0,1,0,0,1,Asthma
+1,1,0,1,1,0,0,1,0,1,0,COVID-19
+1,1,0,1,1,0,0,1,0,1,1,COVID-19
+1,1,0,1,1,0,0,1,1,0,0,Asthma
+1,1,0,1,1,0,0,1,1,0,1,Asthma
+1,1,0,1,1,0,0,1,1,1,0,COVID-19
+1,1,0,1,1,0,0,1,1,1,1,COVID-19
+1,1,0,1,1,0,1,0,0,0,0,Flu
+1,1,0,1,1,0,1,0,0,0,1,Food Poisoning
+1,1,0,1,1,0,1,0,0,1,0,COVID-19
+1,1,0,1,1,0,1,0,0,1,1,COVID-19
+1,1,0,1,1,0,1,0,1,0,0,Flu
+1,1,0,1,1,0,1,0,1,0,1,Food Poisoning
+1,1,0,1,1,0,1,0,1,1,0,COVID-19
+1,1,0,1,1,0,1,0,1,1,1,COVID-19
+1,1,0,1,1,0,1,1,0,0,0,Heart Disease
+1,1,0,1,1,0,1,1,0,0,1,Heart Disease
+1,1,0,1,1,0,1,1,0,1,0,COVID-19
+1,1,0,1,1,0,1,1,0,1,1,COVID-19
+1,1,0,1,1,0,1,1,1,0,0,Heart Disease
+1,1,0,1,1,0,1,1,1,0,1,Heart Disease
+1,1,0,1,1,0,1,1,1,1,0,COVID-19
+1,1,0,1,1,0,1,1,1,1,1,COVID-19
+1,1,0,1,1,1,0,0,0,0,0,Flu
+1,1,0,1,1,1,0,0,0,0,1,Food Poisoning
+1,1,0,1,1,1,0,0,0,1,0,COVID-19
+1,1,0,1,1,1,0,0,0,1,1,COVID-19
+1,1,0,1,1,1,0,0,1,0,0,Flu
+1,1,0,1,1,1,0,0,1,0,1,Food Poisoning
+1,1,0,1,1,1,0,0,1,1,0,COVID-19
+1,1,0,1,1,1,0,0,1,1,1,COVID-19
+1,1,0,1,1,1,0,1,0,0,0,Asthma
+1,1,0,1,1,1,0,1,0,0,1,Asthma
+1,1,0,1,1,1,0,1,0,1,0,COVID-19
+1,1,0,1,1,1,0,1,0,1,1,COVID-19
+1,1,0,1,1,1,0,1,1,0,0,Asthma
+1,1,0,1,1,1,0,1,1,0,1,Asthma
+1,1,0,1,1,1,0,1,1,1,0,COVID-19
+1,1,0,1,1,1,0,1,1,1,1,COVID-19
+1,1,0,1,1,1,1,0,0,0,0,Flu
+1,1,0,1,1,1,1,0,0,0,1,Food Poisoning
+1,1,0,1,1,1,1,0,0,1,0,COVID-19
+1,1,0,1,1,1,1,0,0,1,1,COVID-19
+1,1,0,1,1,1,1,0,1,0,0,Flu
+1,1,0,1,1,1,1,0,1,0,1,Food Poisoning
+1,1,0,1,1,1,1,0,1,1,0,COVID-19
+1,1,0,1,1,1,1,0,1,1,1,COVID-19
+1,1,0,1,1,1,1,1,0,0,0,Heart Disease
+1,1,0,1,1,1,1,1,0,0,1,Heart Disease
+1,1,0,1,1,1,1,1,0,1,0,COVID-19
+1,1,0,1,1,1,1,1,0,1,1,COVID-19
+1,1,0,1,1,1,1,1,1,0,0,Heart Disease
+1,1,0,1,1,1,1,1,1,0,1,Heart Disease
+1,1,0,1,1,1,1,1,1,1,0,COVID-19
+1,1,0,1,1,1,1,1,1,1,1,COVID-19
+1,1,1,0,0,0,0,0,0,0,0,Flu
+1,1,1,0,0,0,0,0,0,0,1,Food Poisoning
+1,1,1,0,0,0,0,0,0,1,0,COVID-19
+1,1,1,0,0,0,0,0,0,1,1,COVID-19
+1,1,1,0,0,0,0,0,1,0,0,Flu
+1,1,1,0,0,0,0,0,1,0,1,Food Poisoning
+1,1,1,0,0,0,0,0,1,1,0,COVID-19
+1,1,1,0,0,0,0,0,1,1,1,COVID-19
+1,1,1,0,0,0,0,1,0,0,0,Asthma
+1,1,1,0,0,0,0,1,0,0,1,Asthma
+1,1,1,0,0,0,0,1,0,1,0,COVID-19
+1,1,1,0,0,0,0,1,0,1,1,COVID-19
+1,1,1,0,0,0,0,1,1,0,0,Asthma
+1,1,1,0,0,0,0,1,1,0,1,Asthma
+1,1,1,0,0,0,0,1,1,1,0,COVID-19
+1,1,1,0,0,0,0,1,1,1,1,COVID-19
+1,1,1,0,0,0,1,0,0,0,0,Flu
+1,1,1,0,0,0,1,0,0,0,1,Food Poisoning
+1,1,1,0,0,0,1,0,0,1,0,COVID-19
+1,1,1,0,0,0,1,0,0,1,1,COVID-19
+1,1,1,0,0,0,1,0,1,0,0,Flu
+1,1,1,0,0,0,1,0,1,0,1,Food Poisoning
+1,1,1,0,0,0,1,0,1,1,0,COVID-19
+1,1,1,0,0,0,1,0,1,1,1,COVID-19
+1,1,1,0,0,0,1,1,0,0,0,Heart Disease
+1,1,1,0,0,0,1,1,0,0,1,Heart Disease
+1,1,1,0,0,0,1,1,0,1,0,COVID-19
+1,1,1,0,0,0,1,1,0,1,1,COVID-19
+1,1,1,0,0,0,1,1,1,0,0,Heart Disease
+1,1,1,0,0,0,1,1,1,0,1,Heart Disease
+1,1,1,0,0,0,1,1,1,1,0,COVID-19
+1,1,1,0,0,0,1,1,1,1,1,COVID-19
+1,1,1,0,0,1,0,0,0,0,0,Flu
+1,1,1,0,0,1,0,0,0,0,1,Food Poisoning
+1,1,1,0,0,1,0,0,0,1,0,COVID-19
+1,1,1,0,0,1,0,0,0,1,1,COVID-19
+1,1,1,0,0,1,0,0,1,0,0,Flu
+1,1,1,0,0,1,0,0,1,0,1,Food Poisoning
+1,1,1,0,0,1,0,0,1,1,0,COVID-19
+1,1,1,0,0,1,0,0,1,1,1,COVID-19
+1,1,1,0,0,1,0,1,0,0,0,Asthma
+1,1,1,0,0,1,0,1,0,0,1,Asthma
+1,1,1,0,0,1,0,1,0,1,0,COVID-19
+1,1,1,0,0,1,0,1,0,1,1,COVID-19
+1,1,1,0,0,1,0,1,1,0,0,Asthma
+1,1,1,0,0,1,0,1,1,0,1,Asthma
+1,1,1,0,0,1,0,1,1,1,0,COVID-19
+1,1,1,0,0,1,0,1,1,1,1,COVID-19
+1,1,1,0,0,1,1,0,0,0,0,Flu
+1,1,1,0,0,1,1,0,0,0,1,Food Poisoning
+1,1,1,0,0,1,1,0,0,1,0,COVID-19
+1,1,1,0,0,1,1,0,0,1,1,COVID-19
+1,1,1,0,0,1,1,0,1,0,0,Flu
+1,1,1,0,0,1,1,0,1,0,1,Food Poisoning
+1,1,1,0,0,1,1,0,1,1,0,COVID-19
+1,1,1,0,0,1,1,0,1,1,1,COVID-19
+1,1,1,0,0,1,1,1,0,0,0,Heart Disease
+1,1,1,0,0,1,1,1,0,0,1,Heart Disease
+1,1,1,0,0,1,1,1,0,1,0,COVID-19
+1,1,1,0,0,1,1,1,0,1,1,COVID-19
+1,1,1,0,0,1,1,1,1,0,0,Heart Disease
+1,1,1,0,0,1,1,1,1,0,1,Heart Disease
+1,1,1,0,0,1,1,1,1,1,0,COVID-19
+1,1,1,0,0,1,1,1,1,1,1,COVID-19
+1,1,1,0,1,0,0,0,0,0,0,Flu
+1,1,1,0,1,0,0,0,0,0,1,Food Poisoning
+1,1,1,0,1,0,0,0,0,1,0,COVID-19
+1,1,1,0,1,0,0,0,0,1,1,COVID-19
+1,1,1,0,1,0,0,0,1,0,0,Flu
+1,1,1,0,1,0,0,0,1,0,1,Food Poisoning
+1,1,1,0,1,0,0,0,1,1,0,COVID-19
+1,1,1,0,1,0,0,0,1,1,1,COVID-19
+1,1,1,0,1,0,0,1,0,0,0,Asthma
+1,1,1,0,1,0,0,1,0,0,1,Asthma
+1,1,1,0,1,0,0,1,0,1,0,COVID-19
+1,1,1,0,1,0,0,1,0,1,1,COVID-19
+1,1,1,0,1,0,0,1,1,0,0,Asthma
+1,1,1,0,1,0,0,1,1,0,1,Asthma
+1,1,1,0,1,0,0,1,1,1,0,COVID-19
+1,1,1,0,1,0,0,1,1,1,1,COVID-19
+1,1,1,0,1,0,1,0,0,0,0,Flu
+1,1,1,0,1,0,1,0,0,0,1,Food Poisoning
+1,1,1,0,1,0,1,0,0,1,0,COVID-19
+1,1,1,0,1,0,1,0,0,1,1,COVID-19
+1,1,1,0,1,0,1,0,1,0,0,Flu
+1,1,1,0,1,0,1,0,1,0,1,Food Poisoning
+1,1,1,0,1,0,1,0,1,1,0,COVID-19
+1,1,1,0,1,0,1,0,1,1,1,COVID-19
+1,1,1,0,1,0,1,1,0,0,0,Heart Disease
+1,1,1,0,1,0,1,1,0,0,1,Heart Disease
+1,1,1,0,1,0,1,1,0,1,0,COVID-19
+1,1,1,0,1,0,1,1,0,1,1,COVID-19
+1,1,1,0,1,0,1,1,1,0,0,Heart Disease
+1,1,1,0,1,0,1,1,1,0,1,Heart Disease
+1,1,1,0,1,0,1,1,1,1,0,COVID-19
+1,1,1,0,1,0,1,1,1,1,1,COVID-19
+1,1,1,0,1,1,0,0,0,0,0,Flu
+1,1,1,0,1,1,0,0,0,0,1,Food Poisoning
+1,1,1,0,1,1,0,0,0,1,0,COVID-19
+1,1,1,0,1,1,0,0,0,1,1,COVID-19
+1,1,1,0,1,1,0,0,1,0,0,Flu
+1,1,1,0,1,1,0,0,1,0,1,Food Poisoning
+1,1,1,0,1,1,0,0,1,1,0,COVID-19
+1,1,1,0,1,1,0,0,1,1,1,COVID-19
+1,1,1,0,1,1,0,1,0,0,0,Asthma
+1,1,1,0,1,1,0,1,0,0,1,Asthma
+1,1,1,0,1,1,0,1,0,1,0,COVID-19
+1,1,1,0,1,1,0,1,0,1,1,COVID-19
+1,1,1,0,1,1,0,1,1,0,0,Asthma
+1,1,1,0,1,1,0,1,1,0,1,Asthma
+1,1,1,0,1,1,0,1,1,1,0,COVID-19
+1,1,1,0,1,1,0,1,1,1,1,COVID-19
+1,1,1,0,1,1,1,0,0,0,0,Flu
+1,1,1,0,1,1,1,0,0,0,1,Food Poisoning
+1,1,1,0,1,1,1,0,0,1,0,COVID-19
+1,1,1,0,1,1,1,0,0,1,1,COVID-19
+1,1,1,0,1,1,1,0,1,0,0,Flu
+1,1,1,0,1,1,1,0,1,0,1,Food Poisoning
+1,1,1,0,1,1,1,0,1,1,0,COVID-19
+1,1,1,0,1,1,1,0,1,1,1,COVID-19
+1,1,1,0,1,1,1,1,0,0,0,Heart Disease
+1,1,1,0,1,1,1,1,0,0,1,Heart Disease
+1,1,1,0,1,1,1,1,0,1,0,COVID-19
+1,1,1,0,1,1,1,1,0,1,1,COVID-19
+1,1,1,0,1,1,1,1,1,0,0,Heart Disease
+1,1,1,0,1,1,1,1,1,0,1,Heart Disease
+1,1,1,0,1,1,1,1,1,1,0,COVID-19
+1,1,1,0,1,1,1,1,1,1,1,COVID-19
+1,1,1,1,0,0,0,0,0,0,0,Flu
+1,1,1,1,0,0,0,0,0,0,1,Food Poisoning
+1,1,1,1,0,0,0,0,0,1,0,COVID-19
+1,1,1,1,0,0,0,0,0,1,1,COVID-19
+1,1,1,1,0,0,0,0,1,0,0,Flu
+1,1,1,1,0,0,0,0,1,0,1,Food Poisoning
+1,1,1,1,0,0,0,0,1,1,0,COVID-19
+1,1,1,1,0,0,0,0,1,1,1,COVID-19
+1,1,1,1,0,0,0,1,0,0,0,Asthma
+1,1,1,1,0,0,0,1,0,0,1,Asthma
+1,1,1,1,0,0,0,1,0,1,0,COVID-19
+1,1,1,1,0,0,0,1,0,1,1,COVID-19
+1,1,1,1,0,0,0,1,1,0,0,Asthma
+1,1,1,1,0,0,0,1,1,0,1,Asthma
+1,1,1,1,0,0,0,1,1,1,0,COVID-19
+1,1,1,1,0,0,0,1,1,1,1,COVID-19
+1,1,1,1,0,0,1,0,0,0,0,Flu
+1,1,1,1,0,0,1,0,0,0,1,Food Poisoning
+1,1,1,1,0,0,1,0,0,1,0,COVID-19
+1,1,1,1,0,0,1,0,0,1,1,COVID-19
+1,1,1,1,0,0,1,0,1,0,0,Flu
+1,1,1,1,0,0,1,0,1,0,1,Food Poisoning
+1,1,1,1,0,0,1,0,1,1,0,COVID-19
+1,1,1,1,0,0,1,0,1,1,1,COVID-19
+1,1,1,1,0,0,1,1,0,0,0,Heart Disease
+1,1,1,1,0,0,1,1,0,0,1,Heart Disease
+1,1,1,1,0,0,1,1,0,1,0,COVID-19
+1,1,1,1,0,0,1,1,0,1,1,COVID-19
+1,1,1,1,0,0,1,1,1,0,0,Heart Disease
+1,1,1,1,0,0,1,1,1,0,1,Heart Disease
+1,1,1,1,0,0,1,1,1,1,0,COVID-19
+1,1,1,1,0,0,1,1,1,1,1,COVID-19
+1,1,1,1,0,1,0,0,0,0,0,Flu
+1,1,1,1,0,1,0,0,0,0,1,Food Poisoning
+1,1,1,1,0,1,0,0,0,1,0,COVID-19
+1,1,1,1,0,1,0,0,0,1,1,COVID-19
+1,1,1,1,0,1,0,0,1,0,0,Flu
+1,1,1,1,0,1,0,0,1,0,1,Food Poisoning
+1,1,1,1,0,1,0,0,1,1,0,COVID-19
+1,1,1,1,0,1,0,0,1,1,1,COVID-19
+1,1,1,1,0,1,0,1,0,0,0,Asthma
+1,1,1,1,0,1,0,1,0,0,1,Asthma
+1,1,1,1,0,1,0,1,0,1,0,COVID-19
+1,1,1,1,0,1,0,1,0,1,1,COVID-19
+1,1,1,1,0,1,0,1,1,0,0,Asthma
+1,1,1,1,0,1,0,1,1,0,1,Asthma
+1,1,1,1,0,1,0,1,1,1,0,COVID-19
+1,1,1,1,0,1,0,1,1,1,1,COVID-19
+1,1,1,1,0,1,1,0,0,0,0,Flu
+1,1,1,1,0,1,1,0,0,0,1,Food Poisoning
+1,1,1,1,0,1,1,0,0,1,0,COVID-19
+1,1,1,1,0,1,1,0,0,1,1,COVID-19
+1,1,1,1,0,1,1,0,1,0,0,Flu
+1,1,1,1,0,1,1,0,1,0,1,Food Poisoning
+1,1,1,1,0,1,1,0,1,1,0,COVID-19
+1,1,1,1,0,1,1,0,1,1,1,COVID-19
+1,1,1,1,0,1,1,1,0,0,0,Heart Disease
+1,1,1,1,0,1,1,1,0,0,1,Heart Disease
+1,1,1,1,0,1,1,1,0,1,0,COVID-19
+1,1,1,1,0,1,1,1,0,1,1,COVID-19
+1,1,1,1,0,1,1,1,1,0,0,Heart Disease
+1,1,1,1,0,1,1,1,1,0,1,Heart Disease
+1,1,1,1,0,1,1,1,1,1,0,COVID-19
+1,1,1,1,0,1,1,1,1,1,1,COVID-19
+1,1,1,1,1,0,0,0,0,0,0,Flu
+1,1,1,1,1,0,0,0,0,0,1,Food Poisoning
+1,1,1,1,1,0,0,0,0,1,0,COVID-19
+1,1,1,1,1,0,0,0,0,1,1,COVID-19
+1,1,1,1,1,0,0,0,1,0,0,Flu
+1,1,1,1,1,0,0,0,1,0,1,Food Poisoning
+1,1,1,1,1,0,0,0,1,1,0,COVID-19
+1,1,1,1,1,0,0,0,1,1,1,COVID-19
+1,1,1,1,1,0,0,1,0,0,0,Asthma
+1,1,1,1,1,0,0,1,0,0,1,Asthma
+1,1,1,1,1,0,0,1,0,1,0,COVID-19
+1,1,1,1,1,0,0,1,0,1,1,COVID-19
+1,1,1,1,1,0,0,1,1,0,0,Asthma
+1,1,1,1,1,0,0,1,1,0,1,Asthma
+1,1,1,1,1,0,0,1,1,1,0,COVID-19
+1,1,1,1,1,0,0,1,1,1,1,COVID-19
+1,1,1,1,1,0,1,0,0,0,0,Flu
+1,1,1,1,1,0,1,0,0,0,1,Food Poisoning
+1,1,1,1,1,0,1,0,0,1,0,COVID-19
+1,1,1,1,1,0,1,0,0,1,1,COVID-19
+1,1,1,1,1,0,1,0,1,0,0,Flu
+1,1,1,1,1,0,1,0,1,0,1,Food Poisoning
+1,1,1,1,1,0,1,0,1,1,0,COVID-19
+1,1,1,1,1,0,1,0,1,1,1,COVID-19
+1,1,1,1,1,0,1,1,0,0,0,Heart Disease
+1,1,1,1,1,0,1,1,0,0,1,Heart Disease
+1,1,1,1,1,0,1,1,0,1,0,COVID-19
+1,1,1,1,1,0,1,1,0,1,1,COVID-19
+1,1,1,1,1,0,1,1,1,0,0,Heart Disease
+1,1,1,1,1,0,1,1,1,0,1,Heart Disease
+1,1,1,1,1,0,1,1,1,1,0,COVID-19
+1,1,1,1,1,0,1,1,1,1,1,COVID-19
+1,1,1,1,1,1,0,0,0,0,0,Flu
+1,1,1,1,1,1,0,0,0,0,1,Food Poisoning
+1,1,1,1,1,1,0,0,0,1,0,COVID-19
+1,1,1,1,1,1,0,0,0,1,1,COVID-19
+1,1,1,1,1,1,0,0,1,0,0,Flu
+1,1,1,1,1,1,0,0,1,0,1,Food Poisoning
+1,1,1,1,1,1,0,0,1,1,0,COVID-19
+1,1,1,1,1,1,0,0,1,1,1,COVID-19
+1,1,1,1,1,1,0,1,0,0,0,Asthma
+1,1,1,1,1,1,0,1,0,0,1,Asthma
+1,1,1,1,1,1,0,1,0,1,0,COVID-19
+1,1,1,1,1,1,0,1,0,1,1,COVID-19
+1,1,1,1,1,1,0,1,1,0,0,Asthma
+1,1,1,1,1,1,0,1,1,0,1,Asthma
+1,1,1,1,1,1,0,1,1,1,0,COVID-19
+1,1,1,1,1,1,0,1,1,1,1,COVID-19
+1,1,1,1,1,1,1,0,0,0,0,Flu
+1,1,1,1,1,1,1,0,0,0,1,Food Poisoning
+1,1,1,1,1,1,1,0,0,1,0,COVID-19
+1,1,1,1,1,1,1,0,0,1,1,COVID-19
+1,1,1,1,1,1,1,0,1,0,0,Flu
+1,1,1,1,1,1,1,0,1,0,1,Food Poisoning
+1,1,1,1,1,1,1,0,1,1,0,COVID-19
+1,1,1,1,1,1,1,0,1,1,1,COVID-19
+1,1,1,1,1,1,1,1,0,0,0,Heart Disease
+1,1,1,1,1,1,1,1,0,0,1,Heart Disease
+1,1,1,1,1,1,1,1,0,1,0,COVID-19
+1,1,1,1,1,1,1,1,0,1,1,COVID-19
+1,1,1,1,1,1,1,1,1,0,0,Heart Disease
+1,1,1,1,1,1,1,1,1,0,1,Heart Disease
+1,1,1,1,1,1,1,1,1,1,0,COVID-19
+1,1,1,1,1,1,1,1,1,1,1,COVID-19
