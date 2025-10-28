@@ -1,5 +1,4 @@
-flask
-numpy
+Flask==3.0.3
 pandas
 scikit-learn
 gunicorn
